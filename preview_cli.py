@@ -7,32 +7,42 @@ def index():
  data=json.loads((ROOT/'catalog.json').read_text(encoding='utf8'))
  require(data['repository']=='Khazix0616/visual-reverse-engineering','repository')
  return data
-def resolve(query):
- q=query.lower().strip();has=lambda r:bool(re.search(r,q))
- data=index()
- if q in data['examples']:return data['examples'][q]
- if has('变形|形变|翻卷|shader|塑料|deform|gpu|飘动'):raise ValueError('FABRIC_CAPABILITY_UNAVAILABLE')
- if has('文字|字体|标题|标语|轮换|数字|排版|typography|slogan'):raise ValueError('Typography is outside this preview. Background selection refused.')
- s12=has('2022|s12');s13=has('2023|s13')
- require(s12!=s13,'Specify S12 fabric or S13 lighting explicitly. Spatial S15 is not included.')
- if s12:
-  require(has('布|织物|fabric|粒子|particle'),'Specify material')
-  require(not has('纯金|金色布|gold only'),'Gold-only fabric unavailable')
-  variant=next((v for r,v in [('蓝白金|blue.white.gold','blue-white-gold'),('黑金|black.gold','black-gold'),('蓝金|blue.gold','blue-gold'),('金红|gold.red','gold-red'),('白蔚蓝|white.azure','white-azure'),('蓝白|blue.white','blue-white'),('白|white','white'),('蓝|blue','blue')] if has(r)),'black')
-  if has('粒子|particle'):variant+='-particles'
-  elif has('染光|atmosphere') and variant in ['blue','black','white']:variant='atmosphere-'+variant
-  key='s12-'+variant
+def choose(q,catalog):
+ s=q.lower().strip()
+ if re.fullmatch(r'(?:采用)?s13黑底暖金静态光场',s):return 's13-static-gold'
+ if s in catalog:return s
+ is12=bool(re.search('s12|2022',s));is13=bool(re.search('s13|2023',s))
+ if is12==is13:raise ValueError('指定一个系列')
+ if re.search('不要|禁止|除了|换成|排除|无粒子|without|no |不要|不含|而非|或|还是|非静态|动态布|动态织|变形|3d|翻卷|物理|shader|飘|模拟|形变|视频布',s):raise ValueError('请拆分复合限制并指定已登记的精确 ID')
+ colors=dict(蓝='blue',白='white',黑='black',金='gold',银='silver',红='red',紫='purple',青='cyan',琥珀='amber',蔚蓝='azure')
+ pat='|'.join(sorted([*colors,*colors.values()],key=len,reverse=True))
+ t=s.replace('暖金','金').replace('金色','金').replace('蔚蓝色','蔚蓝')
+ tokens=re.findall(pat,t)
+ rest=re.sub(pat,'',t)
+ common=r's12|2022|布料|布面|布|织物|布面|静态|背景|粒子|叠层|染光|氛围|色|版|fabric|static|cloth|atmospheric|particles?|atmosphere|overlay' if is12 else r's13|2023|静态|静帧|动态|环境|光场|光照|照明|余烬|粒子|合成|光|背景|色|版|static|dynamic|light(?:ing)?|embers?|particles?|combined'
+ if re.sub(common+r'|[\s\-_]','',rest):raise ValueError('条件未识别，请指定已登记的精确 ID')
+ if is12 and not re.search('布|织物|fabric|cloth|粒子|particle',s):raise ValueError('指定布面或独立粒子')
+ if is13 and not re.search('光|照明|余烬|粒子|light|ember|particle',s):raise ValueError('指定光场或余烬')
+ if not tokens:raise ValueError('请明确颜色')
+ variant='-'.join(colors.get(t,t) for t in tokens)
+ particles=re.search('粒子|particle|余烬|ember|combined',s)
+ static=re.search('静态|静帧|static',s)
+ if is12:
+  ambient=re.search('染光|氛围|atmosphere|atmospheric',s)
+  if re.search('overlay|叠层',s) and not particles:raise ValueError('请明确粒子层')
+  if particles and (ambient or static):raise ValueError('粒子和静态布面分开选')
+  key='s12-'+('atmosphere-' if ambient else '')+variant+('-particles' if particles else '')
  else:
-  require(has('光|照明|背景|light|ember|余烬'),'Specify lighting')
-  require(not (has('静态|static') and has('动态|dynamic')),'Choose one mode')
-  color=next((v for r,v in [('金银|gold.silver','gold-silver'),('蓝金|blue.gold','blue-gold'),('金|gold','gold'),('琥珀|amber','amber'),('青|cyan','cyan'),('紫|purple','purple'),('蓝|blue','blue'),('银|silver','silver')] if has(r)),'red')
-  if has('余烬|ember|particles|粒子'):mode='combined'
-  elif has('动态|dynamic'):mode='dynamic'
-  elif has('静态|static'):mode='static'
-  else:raise ValueError('Specify static or dynamic lighting')
-  key='s13-'+mode+'-'+color
- require(key in data['examples'],'Preset outside the preview')
- return data['examples'][key]
+  dynamic=re.search('动态|dynamic',s)
+  if static and (particles or dynamic) or not (particles or dynamic or static):raise ValueError('指定静态、动态或余烬合成')
+  key='s13-'+('combined' if particles else 'dynamic' if dynamic else 'static')+'-'+variant
+ if key not in catalog:raise ValueError('颜色与模式未登记，拒绝自动代替')
+ return key
+
+
+def resolve(query):
+ items=index()['examples']
+ return items[choose(query,items)]
 def verify(base,pack):
  pathcheck(base)
  for name,m in pack['files'].items():
@@ -48,7 +58,9 @@ def restore(pack_id,target,cache,offline=None):
   with tempfile.TemporaryDirectory(dir=cache) as t:
    tmp=Path(t)/'payload'
    if offline:shutil.copyfile(pathcheck(offline/(pack_id+'.zip')),tmp)
-   else:download('https://github.com/'+data['repository']+'/releases/download/'+data['tag']+'/'+pack_id+'.zip',tmp,pack['bytes'])
+   else:
+    require(re.fullmatch(r'v[0-9.]+-preview[.][0-9]+',pack.get('tag','')),'Unexpected pack tag')
+    download('https://github.com/'+data['repository']+'/releases/download/'+pack['tag']+'/'+pack_id+'.zip',tmp,pack['bytes'])
    require(tmp.stat().st_size==pack['bytes'] and digest(tmp)==h,'archive verification failed')
    os.link(tmp,obj)
  require(obj.stat().st_size==pack['bytes'] and digest(obj)==h,'cache corrupt')
@@ -66,16 +78,22 @@ def restore(pack_id,target,cache,offline=None):
  return 'verified restore'
 def main():
  p=argparse.ArgumentParser()
- p.add_argument('action',choices=['list','route','fetch','verify','doctor'])
+ p.add_argument('action',choices=['reverse','list','route','fetch','verify','doctor'])
  p.add_argument('query',nargs='?',default='')
  p.add_argument('--target',type=Path,default=Path('assets'))
  p.add_argument('--cache',type=Path,default=Path('.vpi-cache'))
  p.add_argument('--offline',type=Path)
  a=p.parse_args();d=index()
+ if a.action=='reverse':
+  require(Path(a.query).is_file(),'Choose a local gallery image or original pack member')
+  h=digest(pathcheck(Path(a.query)))
+  ids=[x for x in d['examples'].values() if x['preview_sha256']==h or any(d['packs'][x['pack']]['files'][n]['sha256']==h for n in x['files'])]
+  require(ids,'Unknown bytes. Use an original gallery file or a verified member.')
+  print(json.dumps(ids,indent=2));return
  if a.action=='list':print('\n'.join(d['examples']));return
  if a.action=='doctor':
   for f,h in d['code'].items():safe(f);require(digest(pathcheck(ROOT/f))==h,'code changed '+f)
-  print(json.dumps(dict(code='verified',tools={n:bool(shutil.which(n)) for n in ['node','ffmpeg','ffprobe']},edge=bool(os.getenv('VISUAL_EDGE_EXE')),playwright=bool(os.getenv('PLAYWRIGHT_ENTRY')))));return
+  print(json.dumps(dict(code='verified',tools={n:bool(shutil.which(n)) for n in ['node','ffmpeg','ffprobe']},edge=Path(os.getenv('VISUAL_EDGE_EXE','')).is_file(),playwright=Path(os.getenv('PLAYWRIGHT_ENTRY','')).is_file())));return
  if a.action=='route':print(json.dumps(resolve(a.query),indent=2));return
  packs=[a.query] if a.query in d['packs'] else list(d['packs']) if a.query=='all' else [resolve(a.query)['pack']]
  for key in packs:

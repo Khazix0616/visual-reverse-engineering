@@ -35,7 +35,7 @@ export class EmberField{
   if(cinematic&&p.smoke){const tick=Math.floor(sampleT*8),key=[tick,p.seed,p.color,p.smoke,p.width,p.height].join(':');if(this.smokeKey!==key){this.smokePair=[this.smokeFrame(tick/8),this.smokeFrame((tick+1)/8)];this.smokeKey=key;}
    x.globalCompositeOperation='lighter';x.globalAlpha=1-frac(sampleT*8);x.drawImage(this.smokePair[0],0,0,p.width,p.height);x.globalAlpha=frac(sampleT*8);x.drawImage(this.smokePair[1],0,0,p.width,p.height);x.globalAlpha=1;}
   if(!this.glow||this.glowColor!==p.color){const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d'),r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'#fff3c8');r.addColorStop(.16,p.color+'e0');r.addColorStop(.4,p.color+'45');r.addColorStop(1,p.color+'00');g.fillStyle=r;g.fillRect(0,0,64,64);this.glow=c;this.glowColor=p.color;}
-  const arr=Array.from({length:count},(_,i)=>this.particle(i,sampleT)).sort((a,b)=>a.z-b.z);x.globalCompositeOperation='lighter';let visible=0;
+  const arr=Array.from({length:count},(_,i)=>this.particle(i,sampleT)).sort((a,b)=>a.z-b.z);if(this.onSample)this.onSample(arr);x.globalCompositeOperation='lighter';let visible=0;
   for(const a of arr){if(a.x<-40||a.y<-40||a.x>p.width+40||a.y>p.height+40)continue;visible++;
    const occlusion=cinematic?1-p.smoke*.18*fbm(a.x/p.width*5,a.y/p.height*5+sampleT*.04,p.seed+31):1,intensity=a.alpha*p.brightness*occlusion*(.7+2.8*a.heat**3);
    const velocity=Math.hypot(a.vx*p.width,a.vy*p.height),trail=Math.min(18,velocity*p.speed*p.shutter),blur=cinematic?a.defocus*a.defocus*2.8:0;

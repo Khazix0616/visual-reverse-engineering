@@ -1,7 +1,7 @@
 {
   "repository": "Khazix0616/visual-reverse-engineering",
-  "tag": "v0.1.0-preview.1",
-  "scope": "preview",
+  "tag": "v0.2.0-preview.2",
+  "scope": "Maintenance prerelease. S12 fabric and particle overlays, S13 light fields and embers only.",
   "packs": {
     "fabric": {
       "sha256": "d08b58dd5b68bb117c6d980d0d0f07fdeb6c6990332f1906ac489e7b5f4f5a7b",
@@ -201,7 +201,8 @@
         }
       },
       "license": "CC-BY-4.0",
-      "notice": "NOTICE.md"
+      "notice": "NOTICE.md",
+      "tag": "v0.1.0-preview.1"
     },
     "light-stills": {
       "sha256": "56eda6ace4d64448f14b03594cb002bef2dde33afff63fb68e84dcc91360b05c",
@@ -333,107 +334,109 @@
         }
       },
       "license": "CC-BY-4.0",
-      "notice": "NOTICE.md"
+      "notice": "NOTICE.md",
+      "tag": "v0.1.0-preview.1"
     },
     "light-motion": {
-      "sha256": "74f31e8dc032a39438bc8468b34258a763c6c9f0774cddd14dabad8db59855c8",
-      "bytes": 23677169,
+      "sha256": "0cca2e95a6333617fc1ddc776b2fe1c95f53b0c8af7ac30d9dd66fa18e0175e0",
+      "bytes": 26255959,
       "files": {
         "NOTICE.md": {
-          "bytes": 2619,
-          "sha256": "035eede01c275d14d7db0e25d73fee54a100e981a373e41550d230ee2841e15f"
+          "bytes": 2812,
+          "sha256": "236d36c058729b614bc09d6c9e40bc85981a2e32b5801f9c87e87b30ff543b27"
         },
         "amber-dynamic.mp4": {
-          "bytes": 1350949,
-          "sha256": "892d3b2155be558e3a2e7cb9a0df6329775bff62c99b548a0de67d24a33fcc5d"
+          "bytes": 1637142,
+          "sha256": "e805e0f5ffb46ccb52d67885109c6d2d84a80cb95de5abf058b09251272d3467"
         },
         "amber-dynamic.mp4.json": {
-          "bytes": 2394,
-          "sha256": "377a49f996f3f6227cc7b66bc33bb90bdcba19dc894f7b7cbd6c50ad34484a99"
+          "bytes": 53687,
+          "sha256": "06e6ae2c74e6651ece71b085538293cb3ef3c04987ed44201a94a76601a5383c"
         },
         "blue-dynamic.mp4": {
-          "bytes": 1623572,
-          "sha256": "2a676973f93f61669657661bd9b9dc2f1e8a425f9d7382219dcb6e6019e260b3"
+          "bytes": 1878819,
+          "sha256": "bf522ab2f43af6c5633657736f4832ff1d326fc89b3c9385e93c1a618004658c"
         },
         "blue-dynamic.mp4.json": {
-          "bytes": 2393,
-          "sha256": "835a2644b9895f14d23a63c899832afc9e4b067bdb7a1ab4615327a6da34fb6d"
+          "bytes": 53686,
+          "sha256": "46a2c48bcab9afdcf87a321ca1813e6a1840c7a16152465a0c41f245176f2584"
         },
         "blue-gold-dynamic.mp4": {
-          "bytes": 1856776,
-          "sha256": "13a295a201dbdb2870dc7f48e40361d2db811e9568e3aa5dec011f73ca86d5c5"
+          "bytes": 2092177,
+          "sha256": "bb0bcb683357b4fa6c5b80dab4d4f0a882745495a4b3a7ce757498e275b1e622"
         },
         "blue-gold-dynamic.mp4.json": {
-          "bytes": 2394,
-          "sha256": "c554e2b62af50a6bfade784039a73fda2589f9c13b746a81d81bcffbe325de08"
+          "bytes": 53687,
+          "sha256": "52e21e1cb41489d3cc2fdcce23a3156963195358456c83fa4562988913e54010"
         },
         "cyan-dynamic.mp4": {
-          "bytes": 1470487,
-          "sha256": "ad2079a034027b56097b3dc2f0ef7b24d9aac59c7e6babc47bc7e1b243818cb9"
+          "bytes": 1799418,
+          "sha256": "8e8fc30102d6ef95f7291454470e226bc25cd7fceac6967d41437a95a6f96ade"
         },
         "cyan-dynamic.mp4.json": {
-          "bytes": 2393,
-          "sha256": "49d148d55ca7c043869c8ea7af28efffe7cf2acb6ddb647059d8d163b89acc74"
+          "bytes": 53686,
+          "sha256": "7ff402fd00f2e27f6d3be05f72cb286263fe88df0a6bf36c02fb7385a0517445"
         },
         "gold-combined.mp4": {
-          "bytes": 4695061,
-          "sha256": "06e790e49326f731feb89bea16b6f36ea566609848f4841ba0ec7464f1256d1a"
+          "bytes": 5086048,
+          "sha256": "ffbf0925a16bad096b861613687d72bb125d4bb465446480ce6057776cd31a69"
         },
         "gold-combined.mp4.json": {
-          "bytes": 2392,
-          "sha256": "465a4f1ec673a144ac359620fbeb8d78e696c2dc36f28b8d5709c9fee506bdad"
+          "bytes": 91763,
+          "sha256": "7f6601aacdf794abd489c76b96c406ed414481984cc119475a2ea86caa639b66"
         },
         "gold-dynamic.mp4": {
-          "bytes": 1518695,
-          "sha256": "ef98ce6abd940ea9b9fc379e2321559d6d6fd65df40cd528391e8be7a5d68bb2"
+          "bytes": 1865441,
+          "sha256": "06d8eb197fce3e06f7bff2d3b2eb61d66d7d5a594985e143ce3804202af2577c"
         },
         "gold-dynamic.mp4.json": {
-          "bytes": 2391,
-          "sha256": "6da508533bbc29c5dcfa75768162e8de8a37edf49a17ff6531f5c32dde3fb876"
+          "bytes": 53684,
+          "sha256": "4ab6502646adcd071c0581fd83d9f00c3dfc0a8d786cba9bcf4141b818620099"
         },
         "gold-silver-dynamic.mp4": {
-          "bytes": 1585469,
-          "sha256": "0bbefaa8a43b438991e694c51647d1c75912783784ec6e78dee0de40edde1236"
+          "bytes": 1976645,
+          "sha256": "0f9f6d979bd9a443be840f91edbbb0d58f921bbdf0c7512365cf30b164b7b81c"
         },
         "gold-silver-dynamic.mp4.json": {
-          "bytes": 2393,
-          "sha256": "6b8d8812434c93b260d4575c6b508300e3d1cc6da3e24edb8bb6c3e67c7d4a15"
+          "bytes": 53686,
+          "sha256": "9494a4d5d6a6ddfb127a957bb29c683cb9edd93b4d905d597100f83e9aaf9ce3"
         },
         "purple-dynamic.mp4": {
-          "bytes": 1641001,
-          "sha256": "b24887efc9072a0a6423bb70a719209565210943ddadccba034a9a4a991b77d8"
+          "bytes": 1744715,
+          "sha256": "30e2b511d3002600a799be9c70cddcd24e17cbc9b34014bfe3ba9f7b5d76ee73"
         },
         "purple-dynamic.mp4.json": {
-          "bytes": 2391,
-          "sha256": "daa3556df0e4d2248cf021fb99d6b01f97f58f117b6abb81c909f9c5581a4d93"
+          "bytes": 53622,
+          "sha256": "8209bbad80ffb610c3d8ccab3b7c6cffbb331f6f747bca032cc0480968dbb4b9"
         },
         "red-combined.mp4": {
-          "bytes": 4573399,
-          "sha256": "fa118a74b88f306f3f273b13fee82f21f8e784d1b89f01428b9f0ab57ea5e2a6"
+          "bytes": 4673433,
+          "sha256": "4a0c4fb37ae7b55366154c746cbc944acb0b8a85fcaa3e63d1fbf24295dd7eda"
         },
         "red-combined.mp4.json": {
-          "bytes": 2392,
-          "sha256": "c024a82ac3bc1eedbcce5efd232860701ebedf9ccc3bb4d056478205b9a71f46"
+          "bytes": 91701,
+          "sha256": "5a0d9a191beb6eec19c2013c46f94217186dd8041ac0524021d0f7b1bfe45549"
         },
         "red-dynamic.mp4": {
-          "bytes": 1425850,
-          "sha256": "aa8d307a3c438576adb4aeddd574fa9626b0e3c1351c8f6ae9d98539d4415e51"
+          "bytes": 1509908,
+          "sha256": "e99648d6c93584ed97ca7a8d3dc35c9203308ed256213e2a39d031a11a6983d1"
         },
         "red-dynamic.mp4.json": {
-          "bytes": 2391,
-          "sha256": "edf75ea800d20d4864679075700963ae075f2b245116728d53531547a00e50c9"
+          "bytes": 53684,
+          "sha256": "ce4f64e8002d7c2d4737a170c29902f8e9912130c1a13394eadcf2a9b24930ce"
         },
         "silver-dynamic.mp4": {
-          "bytes": 1904303,
-          "sha256": "68b87f465e22a36e8aff99fc4a427c2f2539ddedc46f5e5d589ee1d544d4bd2a"
+          "bytes": 1728475,
+          "sha256": "1924f33051f15c4275b15b97d0ea593f758926e3bbcc0b0478b68fc4572edea0"
         },
         "silver-dynamic.mp4.json": {
-          "bytes": 2394,
-          "sha256": "c8045e75e2f481c94ca9caf2dae3df0451202006ab811ec09be119cc38db9cdd"
+          "bytes": 53625,
+          "sha256": "f8c3973638a6c770d27a4c7f0217f5552ca120d1c54424bf6832411f304d27fb"
         }
       },
       "license": "CC-BY-4.0",
-      "notice": "NOTICE.md"
+      "notice": "NOTICE.md",
+      "tag": "v0.2.0-preview.2"
     }
   },
   "examples": {
@@ -453,7 +456,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-black.jpg"
+      "preview": "examples/s12-black.jpg",
+      "preview_sha256": "74bd3335f909a39833d6de201d5d8c5cbffe581b5bc61b8594c6a1fadcafc30f",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-blue": {
       "pack": "fabric",
@@ -471,7 +478,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-blue.jpg"
+      "preview": "examples/s12-blue.jpg",
+      "preview_sha256": "25eaad288d920ad739d535ae02775f3db0fcbfdbd2cdd4a021f712f2e7a7b85a",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-white": {
       "pack": "fabric",
@@ -489,7 +500,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-white.jpg"
+      "preview": "examples/s12-white.jpg",
+      "preview_sha256": "85ba70eab71bedc6c84f553c034024ac24c99d2ca5da0f461856091ba2408f21",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-atmosphere-black": {
       "pack": "fabric",
@@ -507,7 +522,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-atmosphere-black.jpg"
+      "preview": "examples/s12-atmosphere-black.jpg",
+      "preview_sha256": "cc286b0789b280222ad4e87062f0a4fc988d09876336276f61b096409309cbe1",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-atmosphere-blue": {
       "pack": "fabric",
@@ -525,7 +544,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-atmosphere-blue.jpg"
+      "preview": "examples/s12-atmosphere-blue.jpg",
+      "preview_sha256": "7858ed8f07998bcd20d547f7b9a607554cb5f2e5405b2fde3694c2d287abb47f",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-atmosphere-white": {
       "pack": "fabric",
@@ -543,7 +566,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-atmosphere-white.jpg"
+      "preview": "examples/s12-atmosphere-white.jpg",
+      "preview_sha256": "92ab89b72595400364b680c233adf5a3534fa63bc245978dfa562533ad2a04cd",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-black-gold": {
       "pack": "fabric",
@@ -561,7 +588,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-black-gold.jpg"
+      "preview": "examples/s12-black-gold.jpg",
+      "preview_sha256": "a37199380f5bce1c9ee0dace6918dd7e1d7d626654e8f1098b1a01e5ee21277d",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-gold-red": {
       "pack": "fabric",
@@ -579,7 +610,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-gold-red.jpg"
+      "preview": "examples/s12-gold-red.jpg",
+      "preview_sha256": "2a346460ee9b0b2807cb000e96b37acd0a8db51c55856be6771e6ae2ac825739",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-blue-white-gold": {
       "pack": "fabric",
@@ -597,7 +632,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-blue-white-gold.jpg"
+      "preview": "examples/s12-blue-white-gold.jpg",
+      "preview_sha256": "abfd4bdd605850213c7d09eba80a4a1c2b3a9298a1c32b58b2a5578ac8f57a70",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-blue-gold": {
       "pack": "fabric",
@@ -615,7 +654,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-blue-gold.jpg"
+      "preview": "examples/s12-blue-gold.jpg",
+      "preview_sha256": "7fbdb639b55821f063da73ac5e1def6deb9b98e0416295640c746606f177d95f",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-white-azure": {
       "pack": "fabric",
@@ -633,7 +676,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-white-azure.jpg"
+      "preview": "examples/s12-white-azure.jpg",
+      "preview_sha256": "6bf59b7c3ad3786720af818a9405503999ff1baeadb55d47e273f89835e31558",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-blue-white": {
       "pack": "fabric",
@@ -650,7 +697,12 @@
         1440
       ],
       "entry": "fabric/fabric.mjs",
-      "alias_of": "s12-blue-white-gold"
+      "alias_of": "s12-blue-white-gold",
+      "preview_sha256": "abfd4bdd605850213c7d09eba80a4a1c2b3a9298a1c32b58b2a5578ac8f57a70",
+      "preview": "examples/s12-blue-white-gold.jpg",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-black-particles": {
       "pack": "fabric",
@@ -669,7 +721,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-black-particles.jpg"
+      "preview": "examples/s12-black-particles.jpg",
+      "preview_sha256": "a17a1c0bac728ed2fc2b908008a7c74183233a929e899308e7312d93fe14441a",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-blue-particles": {
       "pack": "fabric",
@@ -688,7 +744,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-blue-particles.jpg"
+      "preview": "examples/s12-blue-particles.jpg",
+      "preview_sha256": "f1af8a3a1b1c34daa0cc6348654de68dac08200a5416a331709217c908c7f279",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-white-particles": {
       "pack": "fabric",
@@ -707,7 +767,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-white-particles.jpg"
+      "preview": "examples/s12-white-particles.jpg",
+      "preview_sha256": "291c19b6bcf801793bcf15e9803efe672198904278f6fe610ff5954f7392cd3e",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-black-gold-particles": {
       "pack": "fabric",
@@ -726,7 +790,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-black-gold-particles.jpg"
+      "preview": "examples/s12-black-gold-particles.jpg",
+      "preview_sha256": "d273b71e6e06abaa8eb921cd2948a306f91ec24fe1dcb103537c6fc62ad22714",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-gold-red-particles": {
       "pack": "fabric",
@@ -745,7 +813,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-gold-red-particles.jpg"
+      "preview": "examples/s12-gold-red-particles.jpg",
+      "preview_sha256": "362f5b3041c87aaab1cf541b1047137778d94007bf582b22fceb589819ca7f2b",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-blue-white-gold-particles": {
       "pack": "fabric",
@@ -764,7 +836,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-blue-white-gold-particles.jpg"
+      "preview": "examples/s12-blue-white-gold-particles.jpg",
+      "preview_sha256": "aaabf0ea7c24c0dac59e5686aa8ceddafc4ff2ed51b94c0447baabd4f5c313d3",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-blue-gold-particles": {
       "pack": "fabric",
@@ -783,7 +859,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-blue-gold-particles.jpg"
+      "preview": "examples/s12-blue-gold-particles.jpg",
+      "preview_sha256": "f18336afc8d14a0a64f45bd6cbff95ec8d30a40aed7610330e1ae7ee0122cf78",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-white-azure-particles": {
       "pack": "fabric",
@@ -802,7 +882,11 @@
       ],
       "entry": "fabric/fabric.mjs",
       "alias_of": null,
-      "preview": "examples/s12-white-azure-particles.jpg"
+      "preview": "examples/s12-white-azure-particles.jpg",
+      "preview_sha256": "defdf805199d6331e9e1947d4b3d32affaaadcf13cc449814c1629bab4797617",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s12-blue-white-particles": {
       "pack": "fabric",
@@ -820,7 +904,12 @@
         1440
       ],
       "entry": "fabric/fabric.mjs",
-      "alias_of": "s12-blue-white-gold-particles"
+      "alias_of": "s12-blue-white-gold-particles",
+      "preview_sha256": "aaabf0ea7c24c0dac59e5686aa8ceddafc4ff2ed51b94c0447baabd4f5c313d3",
+      "preview": "examples/s12-blue-white-gold-particles.jpg",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-dynamic-amber": {
       "id": "s13-dynamic-amber",
@@ -838,7 +927,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-dynamic-amber.jpg"
+      "preview": "examples/s13-dynamic-amber.jpg",
+      "preview_sha256": "328b6000cdfce1a71509745f75d138e53de126c293248d965307b680bfadb9a7",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-static-amber": {
       "id": "s13-static-amber",
@@ -856,7 +950,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-static-amber.jpg"
+      "preview": "examples/s13-static-amber.jpg",
+      "preview_sha256": "aa27a1e2daaf36ad5d9bfaaea4a50a5074e525117f8b2f4edf64c0cfbbc54879",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-dynamic-blue": {
       "id": "s13-dynamic-blue",
@@ -874,7 +972,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-dynamic-blue.jpg"
+      "preview": "examples/s13-dynamic-blue.jpg",
+      "preview_sha256": "8fbcb35c5071f1e462fc73f26277750034dbed6f9c1a851c77cbc324af2b4c66",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-dynamic-blue-gold": {
       "id": "s13-dynamic-blue-gold",
@@ -892,7 +995,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-dynamic-blue-gold.jpg"
+      "preview": "examples/s13-dynamic-blue-gold.jpg",
+      "preview_sha256": "a37314256a4a0dcac75e345e0260e3408990a5508b93ac85e9282ebdbed493b8",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-fill-blue-gold": {
       "id": "s13-fill-blue-gold",
@@ -910,7 +1018,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-fill-blue-gold.jpg"
+      "preview": "examples/s13-fill-blue-gold.jpg",
+      "preview_sha256": "b347fb108135622efada5e2e672a1307d35138c0c57f5a18ee66c69193351d4e",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-key-blue-gold": {
       "id": "s13-key-blue-gold",
@@ -928,7 +1040,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-key-blue-gold.jpg"
+      "preview": "examples/s13-key-blue-gold.jpg",
+      "preview_sha256": "824c6e962bc38921c9cf8326a412cb6dcc9272b4a28c99f0fe2aaf277f87ae8f",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-static-blue-gold": {
       "id": "s13-static-blue-gold",
@@ -946,7 +1062,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-static-blue-gold.jpg"
+      "preview": "examples/s13-static-blue-gold.jpg",
+      "preview_sha256": "468a02a14146e7e8b647658eea7073cc5a93ca851a6a6c3d08f0a77ca83889b4",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-static-blue": {
       "id": "s13-static-blue",
@@ -964,7 +1084,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-static-blue.jpg"
+      "preview": "examples/s13-static-blue.jpg",
+      "preview_sha256": "af44ca6d855bcf039de33840c79bb0aa57d778490a0e790cc662f8a7b7d48a56",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-dynamic-cyan": {
       "id": "s13-dynamic-cyan",
@@ -982,7 +1106,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-dynamic-cyan.jpg"
+      "preview": "examples/s13-dynamic-cyan.jpg",
+      "preview_sha256": "82b4a82ddaab1b895b84cff47d0253808c8705a4bd68b96499f7163effb59ec9",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-static-cyan": {
       "id": "s13-static-cyan",
@@ -1000,7 +1129,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-static-cyan.jpg"
+      "preview": "examples/s13-static-cyan.jpg",
+      "preview_sha256": "f1c8038b64e4cf6973d835d6838379909e4af74a924cba6aa908272d5668c4b5",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-combined-gold": {
       "id": "s13-combined-gold",
@@ -1018,7 +1151,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-combined-gold.jpg"
+      "preview": "examples/s13-combined-gold.jpg",
+      "preview_sha256": "fc3c874f680e5516071dadac873612b75e85673c0c573b88af5790ee7116a9ba",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-dynamic-gold": {
       "id": "s13-dynamic-gold",
@@ -1036,7 +1174,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-dynamic-gold.jpg"
+      "preview": "examples/s13-dynamic-gold.jpg",
+      "preview_sha256": "619a7adc8e090e50ea2351a3944ecb37ef377781dd234eee0bcec32976e64d9b",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-dynamic-gold-silver": {
       "id": "s13-dynamic-gold-silver",
@@ -1054,7 +1197,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-dynamic-gold-silver.jpg"
+      "preview": "examples/s13-dynamic-gold-silver.jpg",
+      "preview_sha256": "359a3d2a3ca70d0dd87c0d42b7b28864fdf5299c297f1f02883788eaf9992944",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-fill-gold-silver": {
       "id": "s13-fill-gold-silver",
@@ -1072,7 +1220,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-fill-gold-silver.jpg"
+      "preview": "examples/s13-fill-gold-silver.jpg",
+      "preview_sha256": "cf3d25fc92b7ad2de5aa4e2db13ee96eb43e3cfb86210f6ba0ce5e95f6a940cc",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-key-gold-silver": {
       "id": "s13-key-gold-silver",
@@ -1090,7 +1242,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-key-gold-silver.jpg"
+      "preview": "examples/s13-key-gold-silver.jpg",
+      "preview_sha256": "47c4e7f926e3a1fcf65af6f268c4860861fcfef2293c84d4a8fe167864c9abfb",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-static-gold-silver": {
       "id": "s13-static-gold-silver",
@@ -1108,7 +1264,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-static-gold-silver.jpg"
+      "preview": "examples/s13-static-gold-silver.jpg",
+      "preview_sha256": "baf3f4881c5ab1c5090a88634f230cbc32c8f67043694881f491e51f741ecc83",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-static-gold": {
       "id": "s13-static-gold",
@@ -1126,7 +1286,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-static-gold.jpg"
+      "preview": "examples/s13-static-gold.jpg",
+      "preview_sha256": "8c6ab161e89b1eaef849da91d21007bb4edd90bd5792eb802a10e65a14fcd8aa",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-dynamic-purple": {
       "id": "s13-dynamic-purple",
@@ -1144,7 +1308,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-dynamic-purple.jpg"
+      "preview": "examples/s13-dynamic-purple.jpg",
+      "preview_sha256": "b3e03b696c5cd5b9a2f81ae0e1db00b2dc6f85c85ed853508f961faf904377e4",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-static-purple": {
       "id": "s13-static-purple",
@@ -1162,7 +1331,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-static-purple.jpg"
+      "preview": "examples/s13-static-purple.jpg",
+      "preview_sha256": "1cc24d843b1922b29b75fdb00ba63655c0d4420f52bbdccd809ff5b3082a32ca",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-combined-red": {
       "id": "s13-combined-red",
@@ -1180,7 +1353,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-combined-red.jpg"
+      "preview": "examples/s13-combined-red.jpg",
+      "preview_sha256": "a76dc38c3841904aac1fae55f055abd29fda853d4ee3f78484052793dd3ecd0a",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-dynamic-red": {
       "id": "s13-dynamic-red",
@@ -1198,7 +1376,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-dynamic-red.jpg"
+      "preview": "examples/s13-dynamic-red.jpg",
+      "preview_sha256": "3178164984c01e1f0ccf4a288e8062cf890031ca61c35ddab7d7dd7113791359",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-medium-red": {
       "id": "s13-medium-red",
@@ -1216,7 +1399,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-medium-red.jpg"
+      "preview": "examples/s13-medium-red.jpg",
+      "preview_sha256": "11e0d38a8c38efa399b960de16d80b7a03b3562fee17e5ccbbbd85e42c4496bb",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-particles-red": {
       "id": "s13-particles-red",
@@ -1234,7 +1421,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-particles-red.jpg"
+      "preview": "examples/s13-particles-red.jpg",
+      "preview_sha256": "45b052f9642fccb0b52a1b74c0377d380e573c28a0546a8b4e91bc4bf1bfaa59",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-static-red": {
       "id": "s13-static-red",
@@ -1252,7 +1443,11 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-static-red.jpg"
+      "preview": "examples/s13-static-red.jpg",
+      "preview_sha256": "a8df0ff2740ec55ee01e06f0002844a47781fda77ee174f28d13b5e72e90caf1",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     },
     "s13-dynamic-silver": {
       "id": "s13-dynamic-silver",
@@ -1270,7 +1465,12 @@
       ],
       "fps": 60,
       "frames": 240,
-      "preview": "examples/s13-dynamic-silver.jpg"
+      "preview": "examples/s13-dynamic-silver.jpg",
+      "preview_sha256": "413bae2d24c11763d47777468ef86eb2ad1e6dee70b339d0402290f8dc74e6a0",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616",
+      "playback": "4-second silent loop. Player timing is target dependent."
     },
     "s13-static-silver": {
       "id": "s13-static-silver",
@@ -1288,17 +1488,22 @@
       ],
       "fps": null,
       "frames": 1,
-      "preview": "examples/s13-static-silver.jpg"
+      "preview": "examples/s13-static-silver.jpg",
+      "preview_sha256": "726c464e692a109442448f3a9bbfeb5cd19db691e2d5fc0124708787c18cca8e",
+      "preview_role": "PREVIEW_ONLY",
+      "license": "CC-BY-4.0",
+      "attribution": "Khazix0616"
     }
   },
   "code": {
-    "embers.mjs": "bc2694c34cdcd0b3d43cdbbd2893e15d9520af48e2a0a21093e0b4a21e223bc1",
+    "embers.mjs": "2e018a96bed519149c216874ea7d3cb87d04e2f3d65369db804a73e231e7fde8",
     "fabric-variants.json": "620386b68736fabec3efe3328bc40f01a7a8d181200cfc19f28c873758cb4d9c",
-    "light.mjs": "a1c2a5dd59441d2a01c35649d2c8a40f5d0988346cd47cadddf016a0e79438bd",
-    "preview_cli.py": "34100dfe248f842ec25a2c8f3391e56e417a129245163a80b33709d458ff967d",
+    "light.mjs": "603a60794f949ac008ff2bcc592f33af55175820dbced29831bd8f24d30db580",
+    "preview_cli.py": "70d06687cb583478005819a8f7c0418d2c26b1c17db851f0ca2d05b8cc299791",
     "recover.py": "a06dfdfa8886ea22b28fbef6f72bba2610afbaa44c9c2169867886c5d8e1dfad",
     "fabric/fabric.mjs": "325ba91829163213ef1c2ecd908d5b3d88b52bf6da4eaf60858816f9617fff42",
     "fabric/particles.mjs": "5676cddaac9aa84361e5fbd7632ed064a9a580aec7d822f4b44e84d3aaca00f9",
-    "fabric/s13-embers-source.mjs": "bc2694c34cdcd0b3d43cdbbd2893e15d9520af48e2a0a21093e0b4a21e223bc1"
+    "fabric/s13-embers-source.mjs": "bc2694c34cdcd0b3d43cdbbd2893e15d9520af48e2a0a21093e0b4a21e223bc1",
+    "blank.html": "67a794837a567bd8f79196d104ccfe8453149d2abee960aeb29ec32601aea83c"
   }
 }
