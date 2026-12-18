@@ -1,0 +1,1304 @@
+{
+  "repository": "Khazix0616/visual-reverse-engineering",
+  "tag": "v0.1.0-preview.1",
+  "scope": "preview",
+  "packs": {
+    "fabric": {
+      "sha256": "d08b58dd5b68bb117c6d980d0d0f07fdeb6c6990332f1906ac489e7b5f4f5a7b",
+      "bytes": 83728419,
+      "files": {
+        "NOTICE.md": {
+          "bytes": 2619,
+          "sha256": "035eede01c275d14d7db0e25d73fee54a100e981a373e41550d230ee2841e15f"
+        },
+        "black-gold-particle-layer.png": {
+          "bytes": 257940,
+          "sha256": "25692f948d9ccc97c33c7d72d1dcc8a4b589a96a5d905f438a6c716f2727e2f5"
+        },
+        "black-gold-particles.png": {
+          "bytes": 3051492,
+          "sha256": "02bc5393ed543ea9447bbd8784d754db66720749634ae407599beb417c8ed51f"
+        },
+        "black-gold-particles.webp": {
+          "bytes": 201252,
+          "sha256": "8316149c216854f0c12c8f095704d80bbd9dda5fd4b419a1626c0d6f8084c567"
+        },
+        "black-gold.png": {
+          "bytes": 2900427,
+          "sha256": "a31a19364e834210f588b1c30d520984fe60bde24d0d6e9c0bd956420b42a9c6"
+        },
+        "black-gold.webp": {
+          "bytes": 180350,
+          "sha256": "456512de4f68ac038b9dde4950ba5b2c917e1484ab27cb2c446247dc8ed7a651"
+        },
+        "black-particle-layer.png": {
+          "bytes": 264286,
+          "sha256": "e567bdaa186f8e39d4e87aa11ee384783cf92764ce90ee8b27e946325e76d25f"
+        },
+        "black-particles.png": {
+          "bytes": 2748131,
+          "sha256": "bf1ff1cd6a0d53d7c67b73ff3394d83fdc9b79f50422d3b3aec3e65a0807b037"
+        },
+        "black-particles.webp": {
+          "bytes": 158302,
+          "sha256": "263307ff548cbe937d3d53eed71b99900974775d6d2ba89f5e74e77615ee7523"
+        },
+        "black.png": {
+          "bytes": 3960236,
+          "sha256": "70932525ae9de5060e2ae8eb1cb1949976dbbbbbd1aa911861ad69b0e5dbca21"
+        },
+        "black.webp": {
+          "bytes": 141408,
+          "sha256": "df16d7d95eb181804c212239a085586bcbf9a28d10a9c1dd6c6a6d15dfefa0de"
+        },
+        "blue-gold-particle-layer.png": {
+          "bytes": 250537,
+          "sha256": "3d151945fa0570c851375e00eda29908f0d94737fdecd4e60cc5f6cbb6b0c267"
+        },
+        "blue-gold-particles.png": {
+          "bytes": 3364676,
+          "sha256": "b5cda775e7af24a39709c9cb45d916b08e5a67420106d06a85312178fb7a0525"
+        },
+        "blue-gold-particles.webp": {
+          "bytes": 304780,
+          "sha256": "762b46ca66bd41a57060c0e032a2080a57a8a8700e2bcf2a66594b9fa39f9f11"
+        },
+        "blue-gold.png": {
+          "bytes": 3274461,
+          "sha256": "a99764df600a5d50e7a00f2abb2b508c548ebf8d81ead06cbbbf68bc8992f46a"
+        },
+        "blue-gold.webp": {
+          "bytes": 278324,
+          "sha256": "2cc71cf935d83a607edf602acc8b8965854f38b47f9279a135935e9f1eab769b"
+        },
+        "blue-particle-layer.png": {
+          "bytes": 266944,
+          "sha256": "72f2ed18f38f69d41a8945f03e661c89f124afc0f89b8e2545ea27b82fd3450b"
+        },
+        "blue-particles.png": {
+          "bytes": 3377116,
+          "sha256": "26b29a1d0a2f7079c8f4a24a932496b0b2ece05c27e7d8f3c989b1c8212a0ad0"
+        },
+        "blue-particles.webp": {
+          "bytes": 302840,
+          "sha256": "66a0f7a7a99bcf62a886c62c73eab79e62a04ce4d462a6c7e38a7c6a52ac6ca0"
+        },
+        "blue-white-gold-particle-layer.png": {
+          "bytes": 233074,
+          "sha256": "b5cfa3d3cb73305041679561e93c6f98f39dec997be32336aefd894e99b3dee7"
+        },
+        "blue-white-gold-particles.png": {
+          "bytes": 3399428,
+          "sha256": "559c33805edf7e7e6ce2bb31720805214307e46a295df777b1374f1a5adf443a"
+        },
+        "blue-white-gold-particles.webp": {
+          "bytes": 312106,
+          "sha256": "974c5fc525df6588ab144919098bd0f8e80efea09f83dfee0afecd47801cb135"
+        },
+        "blue-white-gold.png": {
+          "bytes": 3308235,
+          "sha256": "b475c4774ad58fc07d79996e127bf610bfb3a013afd987ec981e5fadae8a50d2"
+        },
+        "blue-white-gold.webp": {
+          "bytes": 285552,
+          "sha256": "a76079bd45a43eb2089c8300cbafa7475cb2462395cc9447bd16bae4cce71cf4"
+        },
+        "blue.png": {
+          "bytes": 4629243,
+          "sha256": "d63ecc4826f341995fc7d2fb1352eb23b9ac5713519f9ef6e4172dc114768e2a"
+        },
+        "blue.webp": {
+          "bytes": 270912,
+          "sha256": "f77b9981e83b2d7e711a84d2d79cd6a79d010b337a2fda02dafcddf16f58db02"
+        },
+        "fabric-black.png": {
+          "bytes": 8372406,
+          "sha256": "c081ea85081f1935d0d2607aba47dc3a561ff18dac6b499ba3d32880078f282d"
+        },
+        "fabric-black.webp": {
+          "bytes": 247116,
+          "sha256": "aaeecb80ab45cb5c07ad076dd478ae2550f241971c989d123ec2f68f79fb4c50"
+        },
+        "fabric-blue.png": {
+          "bytes": 10231625,
+          "sha256": "0f77944eac3d0112043c89e185a383a7be95847dc0469139c44fba71c77ae77c"
+        },
+        "fabric-blue.webp": {
+          "bytes": 535474,
+          "sha256": "585e338b29a156af239b6e1596f8ca18db1b7c3753fae15dc43b87ab1d3a0fe4"
+        },
+        "fabric-white.png": {
+          "bytes": 8140666,
+          "sha256": "0cd36309d9261c7d9b22ba6d32b2174733f958a80dacd6f6dfd2f64903190f82"
+        },
+        "fabric-white.webp": {
+          "bytes": 263618,
+          "sha256": "f9574c573188db8b15a6e2a1154e71c892958c159648b3008ed04ee0dc816243"
+        },
+        "gold-red-particle-layer.png": {
+          "bytes": 233419,
+          "sha256": "bc0b1c0bfa102fe1da67f491f2b7c9df9e23af7710ce813e2a4f5339630e2fbd"
+        },
+        "gold-red-particles.png": {
+          "bytes": 3016085,
+          "sha256": "9350450ca8eba5b4735ce9cc0ac3511b9a4b6091fc943fe505c7e98f5ab1a3aa"
+        },
+        "gold-red-particles.webp": {
+          "bytes": 232628,
+          "sha256": "2ebad9af66a7e5fb89fa2adc953440f95d2aac9fdbdeb5271ae529d36a2fe337"
+        },
+        "gold-red.png": {
+          "bytes": 2925690,
+          "sha256": "ef833bfb85c657b9ee3907abbf8710b720a784b6cb41705d672cb1dfd73e4db3"
+        },
+        "gold-red.webp": {
+          "bytes": 206134,
+          "sha256": "165badaaca52ce0e17782a776ad6cc208101c186834e23831aadcfc708908e4f"
+        },
+        "variants.json": {
+          "bytes": 3387,
+          "sha256": "620386b68736fabec3efe3328bc40f01a7a8d181200cfc19f28c873758cb4d9c"
+        },
+        "white-azure-particle-layer.png": {
+          "bytes": 87042,
+          "sha256": "6699105d9681fbb9d14511b2102431acda6aa9b20605bc9243b175d930074df5"
+        },
+        "white-azure-particles.png": {
+          "bytes": 2497273,
+          "sha256": "0230b07c290a1fc54b8209cb25fa8e4353a5e78b9c5821ae73b9b83d8a1ec460"
+        },
+        "white-azure-particles.webp": {
+          "bytes": 89620,
+          "sha256": "2c98d3f5d97d51b7a26b3774ee16f9a4cd5c199f6443c501544417416d047ed8"
+        },
+        "white-azure.png": {
+          "bytes": 2417933,
+          "sha256": "a021fb1d4d1d97a9f0c60bbff91ac0b64dec5314c96ade18c96ad8da420e69d1"
+        },
+        "white-azure.webp": {
+          "bytes": 78172,
+          "sha256": "f8968347b0ef420592dc6495384cf6ba6b9a2fb758b460727013ace42d582e11"
+        },
+        "white-particle-layer.png": {
+          "bytes": 84351,
+          "sha256": "274512d94514177fa3924fc67a60539b3d581e9fd0473541ff58745c5d7fb522"
+        },
+        "white-particles.png": {
+          "bytes": 2460959,
+          "sha256": "9ea7c0a2c2d3b091778a9e090039098ffa0200feb0eac606263869e3d8baa4f7"
+        },
+        "white-particles.webp": {
+          "bytes": 95772,
+          "sha256": "2aef5ccb1b0fd89c4a566f45b20b409f0c51aa0401ffb65025740a83f0a159ff"
+        },
+        "white.png": {
+          "bytes": 3694810,
+          "sha256": "239b6b956cbbbdf282733e38c532100d228e6beaf63f7861e60440bb6a41bdf1"
+        },
+        "white.webp": {
+          "bytes": 84078,
+          "sha256": "4446c811b5d58ed03ca0af7016e066cd000640599be93aa856c2c0bcacc60b07"
+        }
+      },
+      "license": "CC-BY-4.0",
+      "notice": "NOTICE.md"
+    },
+    "light-stills": {
+      "sha256": "56eda6ace4d64448f14b03594cb002bef2dde33afff63fb68e84dcc91360b05c",
+      "bytes": 16714098,
+      "files": {
+        "NOTICE.md": {
+          "bytes": 2619,
+          "sha256": "035eede01c275d14d7db0e25d73fee54a100e981a373e41550d230ee2841e15f"
+        },
+        "amber.png": {
+          "bytes": 954355,
+          "sha256": "034405e42946b778d48ad15ea3cfe4715e43917741f58f95d9d134ec8e2ac938"
+        },
+        "amber.png.json": {
+          "bytes": 2393,
+          "sha256": "f842f78dc57fc34664a4b2eba7584a23bdb1d78d3144e8b20cdc0a531265bb1f"
+        },
+        "blue-gold-fill.png": {
+          "bytes": 932764,
+          "sha256": "e2b37603f63c169d3f920e62994e6d56720fe500dcca1b6a048d3f118637978f"
+        },
+        "blue-gold-fill.png.json": {
+          "bytes": 2391,
+          "sha256": "7e4095ba4271a7cc71a99bba22fc3d9d01fbc341cd62cd3470410733361a3604"
+        },
+        "blue-gold-key.png": {
+          "bytes": 1007851,
+          "sha256": "2dd6991e6253a4152d12015afe4a7c6e2e3dbd4034a80b5fcfc03e8a2cacdddf"
+        },
+        "blue-gold-key.png.json": {
+          "bytes": 2390,
+          "sha256": "fde95815908c327d08cc4b04b618cfe49796edd5683d1132119daddca9c9746d"
+        },
+        "blue-gold.png": {
+          "bytes": 1399928,
+          "sha256": "21422f664bb8cac0058fc752b5c920c79cb4733fd98e54a72e7acd263e745d18"
+        },
+        "blue-gold.png.json": {
+          "bytes": 2393,
+          "sha256": "9a79973ebc49ff299de74c587fceacd282d96d654e7fea03d72210832dc72343"
+        },
+        "blue.png": {
+          "bytes": 1223477,
+          "sha256": "ad7d199a14e1628fed77251064419fee688eed648979edd4286dc2a93aa51885"
+        },
+        "blue.png.json": {
+          "bytes": 2392,
+          "sha256": "7bbf45d04810a52c4944019578daa34c4257031e2f7aba6ec41eee544137f655"
+        },
+        "cyan.png": {
+          "bytes": 1054432,
+          "sha256": "4d8494ba339c224dfc6e3a950c5f27de1a17716e29bfbb7decebd77cc94577eb"
+        },
+        "cyan.png.json": {
+          "bytes": 2392,
+          "sha256": "d71564bd53c22ceafe88e4c00890aa63b383bb2af65b704006cbc8a2067819b1"
+        },
+        "gold-silver-fill.png": {
+          "bytes": 912453,
+          "sha256": "1ecb612d1ef2ba73da02471c73269c4b647491b4413de0159c6829cd860e02c4"
+        },
+        "gold-silver-fill.png.json": {
+          "bytes": 2390,
+          "sha256": "07768c00c29fa1fa7ed640e11673798b698ae194afa9d9fb65b553627bed76f8"
+        },
+        "gold-silver-key.png": {
+          "bytes": 947670,
+          "sha256": "78462e692fbaa343e57623d9cb8e35de2755431641d5af2a6f1788067a1f3da2"
+        },
+        "gold-silver-key.png.json": {
+          "bytes": 2389,
+          "sha256": "c7ccadf4338997b9e21394cb569a2f5a3dbad20cb2e63bc467eb1edee0309ea7"
+        },
+        "gold-silver.png": {
+          "bytes": 1282849,
+          "sha256": "306f40a92867db0d214142a55905293bb421633986263ce11585b0c67fe7acb0"
+        },
+        "gold-silver.png.json": {
+          "bytes": 2392,
+          "sha256": "c2ed6a6292b05471f9268de8b9563a28305654831fa277e3b1966ca67e7d5410"
+        },
+        "gold.png": {
+          "bytes": 1152952,
+          "sha256": "a0889fa985596e1891aef01344a9dad1999d08605b5d95d1717ab46b9b67b5ff"
+        },
+        "gold.png.json": {
+          "bytes": 2390,
+          "sha256": "297a0ac9632f05b9e4d1ad1f4eca2f65f35542e9ad097238cd5c065d102e9062"
+        },
+        "purple.png": {
+          "bytes": 1251353,
+          "sha256": "bb2519a51f40476f8af0ccbce3ccf6aa948380a964fb37caa8ab15da6d519712"
+        },
+        "purple.png.json": {
+          "bytes": 2390,
+          "sha256": "80a39fe614b5cd49180a1c013b585fbda392f61c351d77d646f6b16a7d586779"
+        },
+        "red-medium.png": {
+          "bytes": 1291012,
+          "sha256": "fd00c31df322f87ddc9ebad7dc72a4e735a1d411076f2983e97deed6cdb3c9b5"
+        },
+        "red-medium.png.json": {
+          "bytes": 2390,
+          "sha256": "24def70a8ec65986906b115ee01ac8ae8fec80e7f6a8d18500c821dcdf3dac88"
+        },
+        "red-particles.png": {
+          "bytes": 1143389,
+          "sha256": "ad0453bb6780482418b69ab58f103d42b95f5f24dbf526b36b0583e09b5a1767"
+        },
+        "red-particles.png.json": {
+          "bytes": 2393,
+          "sha256": "9e992ce1df4fdf6c2cfb2fb45c6fa90fe2e5ad3369087ddd6e4683721277a151"
+        },
+        "red.png": {
+          "bytes": 832930,
+          "sha256": "55423f935b991a02b618dbdd06f4be6786535ec0791df33f3ec81bdee96939ba"
+        },
+        "red.png.json": {
+          "bytes": 2390,
+          "sha256": "3f758b0105040520987ffea5474e5a0c9b82b48dc94321ae592ab8d55c1e5a91"
+        },
+        "silver.png": {
+          "bytes": 1284878,
+          "sha256": "6aabf917cfce4052229a20d11668d19bff16d5b6508759e94def4471c88d2582"
+        },
+        "silver.png.json": {
+          "bytes": 2393,
+          "sha256": "15d88e6b930065e1abeced05df48ce0f54a0f796ac1c952eaa41cc42dbf58204"
+        }
+      },
+      "license": "CC-BY-4.0",
+      "notice": "NOTICE.md"
+    },
+    "light-motion": {
+      "sha256": "74f31e8dc032a39438bc8468b34258a763c6c9f0774cddd14dabad8db59855c8",
+      "bytes": 23677169,
+      "files": {
+        "NOTICE.md": {
+          "bytes": 2619,
+          "sha256": "035eede01c275d14d7db0e25d73fee54a100e981a373e41550d230ee2841e15f"
+        },
+        "amber-dynamic.mp4": {
+          "bytes": 1350949,
+          "sha256": "892d3b2155be558e3a2e7cb9a0df6329775bff62c99b548a0de67d24a33fcc5d"
+        },
+        "amber-dynamic.mp4.json": {
+          "bytes": 2394,
+          "sha256": "377a49f996f3f6227cc7b66bc33bb90bdcba19dc894f7b7cbd6c50ad34484a99"
+        },
+        "blue-dynamic.mp4": {
+          "bytes": 1623572,
+          "sha256": "2a676973f93f61669657661bd9b9dc2f1e8a425f9d7382219dcb6e6019e260b3"
+        },
+        "blue-dynamic.mp4.json": {
+          "bytes": 2393,
+          "sha256": "835a2644b9895f14d23a63c899832afc9e4b067bdb7a1ab4615327a6da34fb6d"
+        },
+        "blue-gold-dynamic.mp4": {
+          "bytes": 1856776,
+          "sha256": "13a295a201dbdb2870dc7f48e40361d2db811e9568e3aa5dec011f73ca86d5c5"
+        },
+        "blue-gold-dynamic.mp4.json": {
+          "bytes": 2394,
+          "sha256": "c554e2b62af50a6bfade784039a73fda2589f9c13b746a81d81bcffbe325de08"
+        },
+        "cyan-dynamic.mp4": {
+          "bytes": 1470487,
+          "sha256": "ad2079a034027b56097b3dc2f0ef7b24d9aac59c7e6babc47bc7e1b243818cb9"
+        },
+        "cyan-dynamic.mp4.json": {
+          "bytes": 2393,
+          "sha256": "49d148d55ca7c043869c8ea7af28efffe7cf2acb6ddb647059d8d163b89acc74"
+        },
+        "gold-combined.mp4": {
+          "bytes": 4695061,
+          "sha256": "06e790e49326f731feb89bea16b6f36ea566609848f4841ba0ec7464f1256d1a"
+        },
+        "gold-combined.mp4.json": {
+          "bytes": 2392,
+          "sha256": "465a4f1ec673a144ac359620fbeb8d78e696c2dc36f28b8d5709c9fee506bdad"
+        },
+        "gold-dynamic.mp4": {
+          "bytes": 1518695,
+          "sha256": "ef98ce6abd940ea9b9fc379e2321559d6d6fd65df40cd528391e8be7a5d68bb2"
+        },
+        "gold-dynamic.mp4.json": {
+          "bytes": 2391,
+          "sha256": "6da508533bbc29c5dcfa75768162e8de8a37edf49a17ff6531f5c32dde3fb876"
+        },
+        "gold-silver-dynamic.mp4": {
+          "bytes": 1585469,
+          "sha256": "0bbefaa8a43b438991e694c51647d1c75912783784ec6e78dee0de40edde1236"
+        },
+        "gold-silver-dynamic.mp4.json": {
+          "bytes": 2393,
+          "sha256": "6b8d8812434c93b260d4575c6b508300e3d1cc6da3e24edb8bb6c3e67c7d4a15"
+        },
+        "purple-dynamic.mp4": {
+          "bytes": 1641001,
+          "sha256": "b24887efc9072a0a6423bb70a719209565210943ddadccba034a9a4a991b77d8"
+        },
+        "purple-dynamic.mp4.json": {
+          "bytes": 2391,
+          "sha256": "daa3556df0e4d2248cf021fb99d6b01f97f58f117b6abb81c909f9c5581a4d93"
+        },
+        "red-combined.mp4": {
+          "bytes": 4573399,
+          "sha256": "fa118a74b88f306f3f273b13fee82f21f8e784d1b89f01428b9f0ab57ea5e2a6"
+        },
+        "red-combined.mp4.json": {
+          "bytes": 2392,
+          "sha256": "c024a82ac3bc1eedbcce5efd232860701ebedf9ccc3bb4d056478205b9a71f46"
+        },
+        "red-dynamic.mp4": {
+          "bytes": 1425850,
+          "sha256": "aa8d307a3c438576adb4aeddd574fa9626b0e3c1351c8f6ae9d98539d4415e51"
+        },
+        "red-dynamic.mp4.json": {
+          "bytes": 2391,
+          "sha256": "edf75ea800d20d4864679075700963ae075f2b245116728d53531547a00e50c9"
+        },
+        "silver-dynamic.mp4": {
+          "bytes": 1904303,
+          "sha256": "68b87f465e22a36e8aff99fc4a427c2f2539ddedc46f5e5d589ee1d544d4bd2a"
+        },
+        "silver-dynamic.mp4.json": {
+          "bytes": 2394,
+          "sha256": "c8045e75e2f481c94ca9caf2dae3df0451202006ab811ec09be119cc38db9cdd"
+        }
+      },
+      "license": "CC-BY-4.0",
+      "notice": "NOTICE.md"
+    }
+  },
+  "examples": {
+    "s12-black": {
+      "pack": "fabric",
+      "id": "s12-black",
+      "asset_id": "approved-base-black",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "fabric-black.png",
+        "fabric-black.webp"
+      ],
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-black.jpg"
+    },
+    "s12-blue": {
+      "pack": "fabric",
+      "id": "s12-blue",
+      "asset_id": "approved-base-blue",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "fabric-blue.png",
+        "fabric-blue.webp"
+      ],
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-blue.jpg"
+    },
+    "s12-white": {
+      "pack": "fabric",
+      "id": "s12-white",
+      "asset_id": "approved-base-white",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "fabric-white.png",
+        "fabric-white.webp"
+      ],
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-white.jpg"
+    },
+    "s12-atmosphere-black": {
+      "pack": "fabric",
+      "id": "s12-atmosphere-black",
+      "asset_id": "atmosphere-black",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "black.png",
+        "black.webp"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-atmosphere-black.jpg"
+    },
+    "s12-atmosphere-blue": {
+      "pack": "fabric",
+      "id": "s12-atmosphere-blue",
+      "asset_id": "atmosphere-blue",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "blue.png",
+        "blue.webp"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-atmosphere-blue.jpg"
+    },
+    "s12-atmosphere-white": {
+      "pack": "fabric",
+      "id": "s12-atmosphere-white",
+      "asset_id": "atmosphere-white",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "white.png",
+        "white.webp"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-atmosphere-white.jpg"
+    },
+    "s12-black-gold": {
+      "pack": "fabric",
+      "id": "s12-black-gold",
+      "asset_id": "atmosphere-black-gold",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "black-gold.png",
+        "black-gold.webp"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-black-gold.jpg"
+    },
+    "s12-gold-red": {
+      "pack": "fabric",
+      "id": "s12-gold-red",
+      "asset_id": "atmosphere-gold-red",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "gold-red.png",
+        "gold-red.webp"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-gold-red.jpg"
+    },
+    "s12-blue-white-gold": {
+      "pack": "fabric",
+      "id": "s12-blue-white-gold",
+      "asset_id": "atmosphere-blue-white-gold",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "blue-white-gold.png",
+        "blue-white-gold.webp"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-blue-white-gold.jpg"
+    },
+    "s12-blue-gold": {
+      "pack": "fabric",
+      "id": "s12-blue-gold",
+      "asset_id": "atmosphere-blue-gold",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "blue-gold.png",
+        "blue-gold.webp"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-blue-gold.jpg"
+    },
+    "s12-white-azure": {
+      "pack": "fabric",
+      "id": "s12-white-azure",
+      "asset_id": "atmosphere-white-azure",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "white-azure.png",
+        "white-azure.webp"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-white-azure.jpg"
+    },
+    "s12-blue-white": {
+      "pack": "fabric",
+      "id": "s12-blue-white",
+      "asset_id": "atmosphere-blue-white",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "STATIC_FABRIC",
+      "files": [
+        "blue-white-gold.png",
+        "blue-white-gold.webp"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": "s12-blue-white-gold"
+    },
+    "s12-black-particles": {
+      "pack": "fabric",
+      "id": "s12-black-particles",
+      "asset_id": "atmosphere-black-particles",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "PARTICLE_OVERLAY",
+      "files": [
+        "black-particles.png",
+        "black-particles.webp",
+        "black-particle-layer.png"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-black-particles.jpg"
+    },
+    "s12-blue-particles": {
+      "pack": "fabric",
+      "id": "s12-blue-particles",
+      "asset_id": "atmosphere-blue-particles",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "PARTICLE_OVERLAY",
+      "files": [
+        "blue-particles.png",
+        "blue-particles.webp",
+        "blue-particle-layer.png"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-blue-particles.jpg"
+    },
+    "s12-white-particles": {
+      "pack": "fabric",
+      "id": "s12-white-particles",
+      "asset_id": "atmosphere-white-particles",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "PARTICLE_OVERLAY",
+      "files": [
+        "white-particles.png",
+        "white-particles.webp",
+        "white-particle-layer.png"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-white-particles.jpg"
+    },
+    "s12-black-gold-particles": {
+      "pack": "fabric",
+      "id": "s12-black-gold-particles",
+      "asset_id": "atmosphere-black-gold-particles",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "PARTICLE_OVERLAY",
+      "files": [
+        "black-gold-particles.png",
+        "black-gold-particles.webp",
+        "black-gold-particle-layer.png"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-black-gold-particles.jpg"
+    },
+    "s12-gold-red-particles": {
+      "pack": "fabric",
+      "id": "s12-gold-red-particles",
+      "asset_id": "atmosphere-gold-red-particles",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "PARTICLE_OVERLAY",
+      "files": [
+        "gold-red-particles.png",
+        "gold-red-particles.webp",
+        "gold-red-particle-layer.png"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-gold-red-particles.jpg"
+    },
+    "s12-blue-white-gold-particles": {
+      "pack": "fabric",
+      "id": "s12-blue-white-gold-particles",
+      "asset_id": "atmosphere-blue-white-gold-particles",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "PARTICLE_OVERLAY",
+      "files": [
+        "blue-white-gold-particles.png",
+        "blue-white-gold-particles.webp",
+        "blue-white-gold-particle-layer.png"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-blue-white-gold-particles.jpg"
+    },
+    "s12-blue-gold-particles": {
+      "pack": "fabric",
+      "id": "s12-blue-gold-particles",
+      "asset_id": "atmosphere-blue-gold-particles",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "PARTICLE_OVERLAY",
+      "files": [
+        "blue-gold-particles.png",
+        "blue-gold-particles.webp",
+        "blue-gold-particle-layer.png"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-blue-gold-particles.jpg"
+    },
+    "s12-white-azure-particles": {
+      "pack": "fabric",
+      "id": "s12-white-azure-particles",
+      "asset_id": "atmosphere-white-azure-particles",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "PARTICLE_OVERLAY",
+      "files": [
+        "white-azure-particles.png",
+        "white-azure-particles.webp",
+        "white-azure-particle-layer.png"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": null,
+      "preview": "examples/s12-white-azure-particles.jpg"
+    },
+    "s12-blue-white-particles": {
+      "pack": "fabric",
+      "id": "s12-blue-white-particles",
+      "asset_id": "atmosphere-blue-white-particles",
+      "source_version": "fabric-routing-20261114.1",
+      "capability": "PARTICLE_OVERLAY",
+      "files": [
+        "blue-white-gold-particles.png",
+        "blue-white-gold-particles.webp",
+        "blue-white-gold-particle-layer.png"
+      ],
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "entry": "fabric/fabric.mjs",
+      "alias_of": "s12-blue-white-gold-particles"
+    },
+    "s13-dynamic-amber": {
+      "id": "s13-dynamic-amber",
+      "pack": "light-motion",
+      "files": [
+        "amber-dynamic.mp4",
+        "amber-dynamic.mp4.json"
+      ],
+      "capability": "dynamic",
+      "variant": "amber",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-dynamic-amber.jpg"
+    },
+    "s13-static-amber": {
+      "id": "s13-static-amber",
+      "pack": "light-stills",
+      "files": [
+        "amber.png",
+        "amber.png.json"
+      ],
+      "capability": "static",
+      "variant": "amber",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-static-amber.jpg"
+    },
+    "s13-dynamic-blue": {
+      "id": "s13-dynamic-blue",
+      "pack": "light-motion",
+      "files": [
+        "blue-dynamic.mp4",
+        "blue-dynamic.mp4.json"
+      ],
+      "capability": "dynamic",
+      "variant": "blue",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-dynamic-blue.jpg"
+    },
+    "s13-dynamic-blue-gold": {
+      "id": "s13-dynamic-blue-gold",
+      "pack": "light-motion",
+      "files": [
+        "blue-gold-dynamic.mp4",
+        "blue-gold-dynamic.mp4.json"
+      ],
+      "capability": "dynamic",
+      "variant": "blue-gold",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-dynamic-blue-gold.jpg"
+    },
+    "s13-fill-blue-gold": {
+      "id": "s13-fill-blue-gold",
+      "pack": "light-stills",
+      "files": [
+        "blue-gold-fill.png",
+        "blue-gold-fill.png.json"
+      ],
+      "capability": "fill",
+      "variant": "blue-gold",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-fill-blue-gold.jpg"
+    },
+    "s13-key-blue-gold": {
+      "id": "s13-key-blue-gold",
+      "pack": "light-stills",
+      "files": [
+        "blue-gold-key.png",
+        "blue-gold-key.png.json"
+      ],
+      "capability": "key",
+      "variant": "blue-gold",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-key-blue-gold.jpg"
+    },
+    "s13-static-blue-gold": {
+      "id": "s13-static-blue-gold",
+      "pack": "light-stills",
+      "files": [
+        "blue-gold.png",
+        "blue-gold.png.json"
+      ],
+      "capability": "static",
+      "variant": "blue-gold",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-static-blue-gold.jpg"
+    },
+    "s13-static-blue": {
+      "id": "s13-static-blue",
+      "pack": "light-stills",
+      "files": [
+        "blue.png",
+        "blue.png.json"
+      ],
+      "capability": "static",
+      "variant": "blue",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-static-blue.jpg"
+    },
+    "s13-dynamic-cyan": {
+      "id": "s13-dynamic-cyan",
+      "pack": "light-motion",
+      "files": [
+        "cyan-dynamic.mp4",
+        "cyan-dynamic.mp4.json"
+      ],
+      "capability": "dynamic",
+      "variant": "cyan",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-dynamic-cyan.jpg"
+    },
+    "s13-static-cyan": {
+      "id": "s13-static-cyan",
+      "pack": "light-stills",
+      "files": [
+        "cyan.png",
+        "cyan.png.json"
+      ],
+      "capability": "static",
+      "variant": "cyan",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-static-cyan.jpg"
+    },
+    "s13-combined-gold": {
+      "id": "s13-combined-gold",
+      "pack": "light-motion",
+      "files": [
+        "gold-combined.mp4",
+        "gold-combined.mp4.json"
+      ],
+      "capability": "combined",
+      "variant": "gold",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-combined-gold.jpg"
+    },
+    "s13-dynamic-gold": {
+      "id": "s13-dynamic-gold",
+      "pack": "light-motion",
+      "files": [
+        "gold-dynamic.mp4",
+        "gold-dynamic.mp4.json"
+      ],
+      "capability": "dynamic",
+      "variant": "gold",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-dynamic-gold.jpg"
+    },
+    "s13-dynamic-gold-silver": {
+      "id": "s13-dynamic-gold-silver",
+      "pack": "light-motion",
+      "files": [
+        "gold-silver-dynamic.mp4",
+        "gold-silver-dynamic.mp4.json"
+      ],
+      "capability": "dynamic",
+      "variant": "gold-silver",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-dynamic-gold-silver.jpg"
+    },
+    "s13-fill-gold-silver": {
+      "id": "s13-fill-gold-silver",
+      "pack": "light-stills",
+      "files": [
+        "gold-silver-fill.png",
+        "gold-silver-fill.png.json"
+      ],
+      "capability": "fill",
+      "variant": "gold-silver",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-fill-gold-silver.jpg"
+    },
+    "s13-key-gold-silver": {
+      "id": "s13-key-gold-silver",
+      "pack": "light-stills",
+      "files": [
+        "gold-silver-key.png",
+        "gold-silver-key.png.json"
+      ],
+      "capability": "key",
+      "variant": "gold-silver",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-key-gold-silver.jpg"
+    },
+    "s13-static-gold-silver": {
+      "id": "s13-static-gold-silver",
+      "pack": "light-stills",
+      "files": [
+        "gold-silver.png",
+        "gold-silver.png.json"
+      ],
+      "capability": "static",
+      "variant": "gold-silver",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-static-gold-silver.jpg"
+    },
+    "s13-static-gold": {
+      "id": "s13-static-gold",
+      "pack": "light-stills",
+      "files": [
+        "gold.png",
+        "gold.png.json"
+      ],
+      "capability": "static",
+      "variant": "gold",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-static-gold.jpg"
+    },
+    "s13-dynamic-purple": {
+      "id": "s13-dynamic-purple",
+      "pack": "light-motion",
+      "files": [
+        "purple-dynamic.mp4",
+        "purple-dynamic.mp4.json"
+      ],
+      "capability": "dynamic",
+      "variant": "purple",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-dynamic-purple.jpg"
+    },
+    "s13-static-purple": {
+      "id": "s13-static-purple",
+      "pack": "light-stills",
+      "files": [
+        "purple.png",
+        "purple.png.json"
+      ],
+      "capability": "static",
+      "variant": "purple",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-static-purple.jpg"
+    },
+    "s13-combined-red": {
+      "id": "s13-combined-red",
+      "pack": "light-motion",
+      "files": [
+        "red-combined.mp4",
+        "red-combined.mp4.json"
+      ],
+      "capability": "combined",
+      "variant": "red",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-combined-red.jpg"
+    },
+    "s13-dynamic-red": {
+      "id": "s13-dynamic-red",
+      "pack": "light-motion",
+      "files": [
+        "red-dynamic.mp4",
+        "red-dynamic.mp4.json"
+      ],
+      "capability": "dynamic",
+      "variant": "red",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-dynamic-red.jpg"
+    },
+    "s13-medium-red": {
+      "id": "s13-medium-red",
+      "pack": "light-stills",
+      "files": [
+        "red-medium.png",
+        "red-medium.png.json"
+      ],
+      "capability": "medium",
+      "variant": "red",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-medium-red.jpg"
+    },
+    "s13-particles-red": {
+      "id": "s13-particles-red",
+      "pack": "light-stills",
+      "files": [
+        "red-particles.png",
+        "red-particles.png.json"
+      ],
+      "capability": "particles",
+      "variant": "red",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-particles-red.jpg"
+    },
+    "s13-static-red": {
+      "id": "s13-static-red",
+      "pack": "light-stills",
+      "files": [
+        "red.png",
+        "red.png.json"
+      ],
+      "capability": "static",
+      "variant": "red",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-static-red.jpg"
+    },
+    "s13-dynamic-silver": {
+      "id": "s13-dynamic-silver",
+      "pack": "light-motion",
+      "files": [
+        "silver-dynamic.mp4",
+        "silver-dynamic.mp4.json"
+      ],
+      "capability": "dynamic",
+      "variant": "silver",
+      "entry": "light.mjs",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 60,
+      "frames": 240,
+      "preview": "examples/s13-dynamic-silver.jpg"
+    },
+    "s13-static-silver": {
+      "id": "s13-static-silver",
+      "pack": "light-stills",
+      "files": [
+        "silver.png",
+        "silver.png.json"
+      ],
+      "capability": "static",
+      "variant": "silver",
+      "entry": "light.mjs",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "fps": null,
+      "frames": 1,
+      "preview": "examples/s13-static-silver.jpg"
+    }
+  },
+  "code": {
+    "embers.mjs": "bc2694c34cdcd0b3d43cdbbd2893e15d9520af48e2a0a21093e0b4a21e223bc1",
+    "fabric-variants.json": "620386b68736fabec3efe3328bc40f01a7a8d181200cfc19f28c873758cb4d9c",
+    "light.mjs": "a1c2a5dd59441d2a01c35649d2c8a40f5d0988346cd47cadddf016a0e79438bd",
+    "preview_cli.py": "34100dfe248f842ec25a2c8f3391e56e417a129245163a80b33709d458ff967d",
+    "recover.py": "a06dfdfa8886ea22b28fbef6f72bba2610afbaa44c9c2169867886c5d8e1dfad",
+    "fabric/fabric.mjs": "325ba91829163213ef1c2ecd908d5b3d88b52bf6da4eaf60858816f9617fff42",
+    "fabric/particles.mjs": "5676cddaac9aa84361e5fbd7632ed064a9a580aec7d822f4b44e84d3aaca00f9",
+    "fabric/s13-embers-source.mjs": "bc2694c34cdcd0b3d43cdbbd2893e15d9520af48e2a0a21093e0b4a21e223bc1"
+  }
+}

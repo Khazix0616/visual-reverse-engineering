@@ -1,0 +1,131 @@
+{
+  "variants": {
+    "black": {
+      "webp": "black.webp",
+      "png": "black.png",
+      "particles": false,
+      "base_variant": "black",
+      "theme": "dark"
+    },
+    "blue": {
+      "webp": "blue.webp",
+      "png": "blue.png",
+      "particles": false,
+      "base_variant": "blue",
+      "theme": "dark"
+    },
+    "white": {
+      "webp": "white.webp",
+      "png": "white.png",
+      "particles": false,
+      "base_variant": "white",
+      "theme": "light"
+    },
+    "black-gold": {
+      "webp": "black-gold.webp",
+      "png": "black-gold.png",
+      "particles": false,
+      "base_variant": "black-gold",
+      "theme": "dark"
+    },
+    "gold-red": {
+      "webp": "gold-red.webp",
+      "png": "gold-red.png",
+      "particles": false,
+      "base_variant": "gold-red",
+      "theme": "dark"
+    },
+    "blue-white-gold": {
+      "webp": "blue-white-gold.webp",
+      "png": "blue-white-gold.png",
+      "particles": false,
+      "base_variant": "blue-white-gold",
+      "theme": "dark"
+    },
+    "blue-gold": {
+      "webp": "blue-gold.webp",
+      "png": "blue-gold.png",
+      "particles": false,
+      "base_variant": "blue-gold",
+      "theme": "dark"
+    },
+    "white-azure": {
+      "webp": "white-azure.webp",
+      "png": "white-azure.png",
+      "particles": false,
+      "base_variant": "white-azure",
+      "theme": "light"
+    },
+    "blue-white": {
+      "webp": "blue-white-gold.webp",
+      "png": "blue-white-gold.png",
+      "particles": false,
+      "base_variant": "blue-white",
+      "theme": "dark"
+    },
+    "black-particles": {
+      "webp": "black-particles.webp",
+      "png": "black-particles.png",
+      "particles": true,
+      "base_variant": "black",
+      "theme": "dark"
+    },
+    "blue-particles": {
+      "webp": "blue-particles.webp",
+      "png": "blue-particles.png",
+      "particles": true,
+      "base_variant": "blue",
+      "theme": "dark"
+    },
+    "white-particles": {
+      "webp": "white-particles.webp",
+      "png": "white-particles.png",
+      "particles": true,
+      "base_variant": "white",
+      "theme": "light"
+    },
+    "black-gold-particles": {
+      "webp": "black-gold-particles.webp",
+      "png": "black-gold-particles.png",
+      "particles": true,
+      "base_variant": "black-gold",
+      "theme": "dark"
+    },
+    "gold-red-particles": {
+      "webp": "gold-red-particles.webp",
+      "png": "gold-red-particles.png",
+      "particles": true,
+      "base_variant": "gold-red",
+      "theme": "dark"
+    },
+    "blue-white-gold-particles": {
+      "webp": "blue-white-gold-particles.webp",
+      "png": "blue-white-gold-particles.png",
+      "particles": true,
+      "base_variant": "blue-white-gold",
+      "theme": "dark"
+    },
+    "blue-gold-particles": {
+      "webp": "blue-gold-particles.webp",
+      "png": "blue-gold-particles.png",
+      "particles": true,
+      "base_variant": "blue-gold",
+      "theme": "dark"
+    },
+    "white-azure-particles": {
+      "webp": "white-azure-particles.webp",
+      "png": "white-azure-particles.png",
+      "particles": true,
+      "base_variant": "white-azure",
+      "theme": "light"
+    },
+    "blue-white-particles": {
+      "webp": "blue-white-gold-particles.webp",
+      "png": "blue-white-gold-particles.png",
+      "particles": true,
+      "base_variant": "blue-white",
+      "theme": "dark"
+    }
+  },
+  "default_density": "balanced"
+}
