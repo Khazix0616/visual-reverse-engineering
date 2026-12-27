@@ -6,6 +6,14 @@ This maintenance update contains S12 procedural cloth and particle planes, S13 l
 
 本次预览提供独立生成的织物、粒子与光场。未覆盖全部作品、正式生产协议或跨平台验收。请使用高清包制作，图库只用于选样。
 
+## Restore the three-workbench maintenance suite
+
+Use Python 3.12+ and Git in a new directory. [restore_workbenches.py](restore_workbenches.py) binds the exact three published commits and verifies the original three release ZIPs and adapter locks. It supports rerunning the same verified root.
+
+    python restore_workbenches.py D:/VPI-workbench
+
+The resulting root contains core, ppt, video, fresh-cache and workbench-lock.json. Follow the README in each restored checkout to install the separately licensed runtime tools and produce editable PPT and captured video. The lock explicitly preserves the existing maintenance preview scope, including the target playback limits.
+
 ## Restore
 
 Use Python 3.12 or newer from the root of a trusted checkout. Pin the exact commit before use. No external Python packages are needed. Keep the checkout and its catalog together. Each fetch verifies the ZIP and every member before installation. Rerunning verifies existing files. Set --cache and --target to choose separate directories. To restore previously downloaded release archives add --offline followed by the archive folder.
