@@ -1,0 +1,1324 @@
+UNIVERSAL PPT PRODUCTION V2.3
+可编辑演示与真实放映   /   GITHUB NATIVE FULLSOURCE
+正式生产发行 v1.0.0   •   Khazix0616   •   MIT   •   继承 V2.2.docx
+SHA-256  f3c63184c5c22ee9aee945bb34249cd64d68d7ff507942df94bb7aaebc1b5e6f
+本卷如何执行
+先锁定讲者、每页原文、图表数字和可编辑等级。为第 i 页建立同一条关联记录，连接内容 ID、版式、背景家族、生产资产哈希、可见区域、对象名、音视频触发和 i→i+1 交接。最后一页没有出边。用页序表检查总计 N−1 条，隐藏页和自定义放映另建播放路径。
+正文采用暖金光场时，从静帧开始，把深黑区留给可编辑文字。用 PowerPoint 导出的最终页面和去掉光场的副本对照，记录可见照明范围、被挡区域和阅读对比。若只剩窄边，按 F06 复核。换一张金色材质也不能把同一机制算作两个家族。第 65、71 章必须落到最终 PPTX，逐页记录用户锁定的来源与边界。
+演讲者手动前进时，背景影片不得夺走点击。验证进入、首帧、暂停、跳页、返回、重播、导出静态及离线重开。用真实 PowerPoint 检查动画窗格、Morph 对象配对、模型中间态及讲者备注；仅有 XML 只能说明结构。
+正式工作台恢复与调用
+在新目录恢复三仓。Git、Python 3.12+，按需要安装各专业工具。
+git clone --depth 1 --branch v1.0.0 https://github.com/Khazix0616/visual-reverse-engineering.git bootstrap
+python bootstrap/restore_workbenches.py VPI-workbench
+cd VPI-workbench
+python core/production.py verify P
+python core/production.py run P s13-static-gold
+以 workbench-lock.json 核对三仓提交和三包摘要。恢复工具按锁检验实际文件。
+反查以文件原字节为准。若匹配多个别名，核对实际成员和用途。回滚时切换到整套旧检出目录和原缓存。不得在旧目录内覆盖同名包。以下路径以 post 为基准。
+本卷补充验收
+先把三维对象、编辑文字、放映点击和影片的状态分开。插入模型后，逐页留存原生模型关系、模型字节、相机方向和命名对应。Morph 以实际放映中间态为准。快速连按、返回、再次进入及播放暂停分别留证，检查影片控件是否截获点击。
+使用目标工程实际嵌入的 GLB 和视频，核对原生三维、切换中间态和混合媒体各自的成功条件。启动白屏、连按停顿和宿主差异须单列。
+选择 S12 背景时先核对 core/catalog.json 与实际选路回执。静态布料图、粒子叠层和混合承载按实际用途分别选路。S12 的 HYBRID_PPT_MEDIA 限获准静态布面加原生前景。粒子另走独立叠层接口，禁止把布料变形或预渲染影片标为已支持。新生成材质另做原尺寸审图和目标放映。
+公开生产版的资源入口
+本卷绑定三仓 v1.0.0 正式发行。各包沿用已授权的原始发布地址及摘要。资源选路、原生生产及目标验收各自留证。
+https://github.com/Khazix0616/visual-reverse-engineering
+https://github.com/Khazix0616/visual-reverse-engineering/releases/tag/v1.0.0
+核心版本  v1.0.0，完整提交见 workbench-lock.json
+在新的空目录内，以匿名 Git 检出核心。以下命令在对应目录执行，完整性检查失败时保留错误并隔离损坏对象。完整演练才取 all，日常单项制作按需获取。
+git clone --depth 1 --branch v1.0.0 https://github.com/Khazix0616/visual-reverse-engineering.git core
+cd core
+git rev-parse HEAD
+python preview_cli.py doctor
+python preview_cli.py route "S12黑金织物"
+python preview_cli.py fetch "采用S13黑底暖金静态光场"
+python preview_cli.py fetch fabric
+python preview_cli.py fetch light-motion
+python preview_cli.py verify all
+用视觉样例反查生产源
+先打开 examples/README.md，在 catalog.json 的 examples 中查找图下 ID。从 pack 和 files 定位包内生产文件，再用 packs 的大小、包哈希和成员哈希验证。下列摘要对应这次真实下载。
+fabric.zip  83728419 B
+sha256:d08b58dd5b68bb117c6d980d0d0f07fdeb6c6990332f1906ac489e7b5f4f5a7b
+light-motion.zip  26255959 B
+sha256:0cca2e95a6333617fc1ddc776b2fe1c95f53b0c8af7ac30d9dd66fa18e0175e0
+light-stills.zip  16714098 B
+sha256:56eda6ace4d64448f14b03594cb002bef2dde33afff63fb68e84dcc91360b05c
+s12-black-gold 对应 atmosphere-black-gold，选用 2560×1440 的染光母图。普通黑、蓝、白另有 3840×2160 母图。蓝白沿用蓝白金的已登记别名，粒子同理。需要单独控制余烬时选择透明层。嵌入网页前确认图层卸载后 DOM 与宿主样式恢复。
+s13-static-gold 提供 3840×2160 母图和同名参数回执。仅做静帧时无需视频。s13-dynamic-red 与 s13-combined-gold 提供不同的照明与粒子组合。三种示例均需核对目标文案和使用环境。
+公开的原创视觉资产依 CC BY 4.0 署名 Khazix0616。保留 NOTICE.md 与具体来源，标明裁切、改色或其他修改。代码和技术文档适用 MIT 的范围见各仓许可。第三方素材、原片、字体和历史项目不得从本次授权推定可分发。
+https://creativecommons.org/licenses/by/4.0/
+媒介消费与失败处理
+https://github.com/Khazix0616/ppt-production-workbench
+https://github.com/Khazix0616/ppt-production-workbench/releases/tag/v1.0.0
+PPT  v1.0.0，完整提交见 workbench-lock.json
+git clone --depth 1 --branch v1.0.0 https://github.com/Khazix0616/ppt-production-workbench.git ppt
+在与 core 同级的目录检出下游，核对 core.lock.json 与核心提交、包摘要和代码摘要。进入下游目录再运行以下消费测试。
+pwsh -NoProfile -File ./Test-Background.ps1 -Core ../core -Assets ../core/assets -OutputPath ./lighting-test.pptx
+两页夹具检查原生标题、正文点击出现、背景内嵌和重开导图。长稿另验相邻页面、全稿分布、摄影和 S15 空间，不得把短夹具写成全稿验收。
+在新目标启动渲染
+下载和渲染分两步检查。下载使用 Python 3.12 的标准库。在核心根执行 doctor 时，若某项运行时显示 false，先核实本次是否需要它。doctor 只能检查代码摘要、命令是否可发现及环境变量是否设置。实际渲染仍须运行下面的命令。
+实测组合为 Node 24、Playwright 1.63.0、Edge 159。本地运行时与公开许可分开。将 Playwright 安装在独立工具目录，PLAYWRIGHT_ENTRY 取该包的 index.mjs 的绝对路径。VISUAL_EDGE_EXE 取已安装的 Edge 可执行文件。视频还需将 FFMPEG 指向含 libx264 的 FFmpeg 可执行文件。按需安装，保留来源、版本和二进制散列。
+在核心根运行，从 list 选择主光与补光。每次使用未占用的输出文件名。先检查 JSON 回执中的 adapter、source、output、host、profile 和 c，逐项与本次运行和文件摘要对照。
+node light.mjs list
+node light.mjs static gold my-gold.png
+node light.mjs dynamic red my-red.mp4
+node light.mjs combined gold my-embers.mp4
+node light.mjs particles red my-layer.png
+静态或动态图均可在文件名后加一个本地 JSON 参数文件。先只改一项。要把主光向右移动，可把 keyX 从 −0.065 改为 0.08。复测文字区是否压到亮部。若纹理也变了，先核实 seed 和 seconds。查看透明层时分别垫黑底与浅灰底，合成时保留加亮关系，避免直接当作不透明素材。
+从一句话确定资源
+“黑色基底、暖金色方向光、不做动画”对应照明静帧。PPT 适配器可直接接收这句话。核心命令需明确 S13、静态、金光三个条件。只说黑金时，应先分清材质、照明还是立体空间。选项缺失或相互冲突时向委托人核实。
+“给蓝白色布面叠独立粒子”先到 S12 布面条目复查别名，再选择透明层。若要求布面翻卷，当前公开能力不足。不要对静态结果做二维扭曲来交差。
+“让红光从镜头内逐渐退去”是照明动画。先看无粒子动态片段。默认参数生成循环，单向退场仍要在工程时间轴设计曝光变化，检查尾部是否回亮。
+升级、离线与审计
+换版本时在第二个目录获取新发行和对应锁，记录兼容关系和实际变化。遇到版本不一致、同名文件错哈希、目标残缺或缓存污染时，保留原件并选择新的空目标和缓存。禁止为得到通过结果覆盖校验值。
+手头有独立下载的原始 ZIP 时，使用 --offline 加 ZIP 所在目录。若需指定缓存，使用 --cache。--target 指向包含各包子目录的新资源根。已验证缓存可离线复用，每次仍逐项校验。
+版本锁包含当前源提交、包摘要、所选成员、变体、预览 ID、参数、实际运行依赖和目标产物。哈希一致验证的是字节。视觉、编辑、动态、性能与受众理解须另验。
+验证顺序为选样、母图回取、像素与字体检查、实际嵌入、PowerPoint 重开、逐页渲染、点击实播、编辑再保存。任一轮对文稿字节有修改都重签最终版本。
+本次支持指定布面、粒子、光场、选路和生产适配。原始历史作品、第三方字体及媒体需独立授权。首次实测的 11 条 60fps 组件均完整解码，Edge 无头播放逐条出现 1 至 6 帧掉帧，不能签发无掉帧结论。
+作者侧实验与历史命令边界
+历史实验中的相对路径只用于辨识方法。生产时以本卷的正式调用入口、版本锁、实际目标及独立授权为准。
+发行入口与使用边界
+本卷按 v1.0.0 发布，适用于通过登记的生产入口。完整历史复验、物理播放、WPS 和全库等效性分别核验。继承段中的旧版本号、示例目录及历史命令属于方法记录。
+A 指 visual-reverse-engineering，P 指 ppt-production-workbench，B 指 video-production-workbench。Target 是用户当前工程。只把经验证的版本根映射到对应代号。卷标、用户名、工作目录和旧端口均不属于接口。先锁 A，再核对选用的 P、B 对该版本的兼容关系。无兼容声明需在隔离目标做组合验证。禁止从旧安装目录静默补文件。
+从发布者身份、仓库和 Release 的对应关系开始，核对标签解析出的完整提交、发行清单摘要、协议版本、工具链、资产包尺寸与逐文件哈希、许可和通知。由独立可信渠道取得锁摘要。把解析结果固化在目标工程。升级时生成第二份锁，复测后切换；回退同时回到原提交、运行环境和配套资产。不得用移动分支覆盖生产锁。
+恢复、发现与实际调用
+空缓存恢复先查许可及空间，再取必需对象，逐字节验证 SHA-256。对缓存命中执行同样检查。跨盘在目的卷暂存，完成验证后再切换。拒绝路径逃逸、重解析点、大小不符、不可信跳转和冲突名称。网络失败只可沿用已核验且版本完全相同的缓存，缺少受限对象则隔离相应能力。不能用缩略图填补生产母图。
+在工作台根目录依次核验协议正文、三仓提交、资产与适配器。目标项目按本卷标准执行。
+python core/production.py verify P
+先读最新正式目录与每个候选的 manifest。识别任务媒介、作品年份、交互或材质机制、动静需求、语种和编辑性。点名作品先完整理解登记包、专项、有效新增文件、外部权威实现及外置指导。图片要目视，代码需追到实际调用，证据应区分观察与推断。精确同哈希的已读内容仅复用明确覆盖范围。未选用也要在账本标明。仅当用户明确缩小阅读时采用限定阅读。普通任务按相关能力读取。
+图库选择须反查 example_id、源清单、生产资产、实现与适配层。若未登记或已退役，停止自动采用。未来作品先发现其正式清单和验证状态再纳入，禁止仅凭相似名称猜测。只有黑金背景时，比较织物、环境照明与空间主视觉，再按题意决策。
+python route.py "S12黑金织物"
+python route.py "采用S13黑底暖金静态光场"
+首例需在对应版本中校验解析器摘要，经 STATIC_FABRIC 选择 black-gold 和实际高清文件。纯金独色缺档须说明。粒子预设只支持叠层，SHADER_DEFORMATION 已退役。第二例只生成静帧。文字请求分别进入 S12 电影标题与身份、S13 报告双字体或标语整行轮换，中文均需重新测字、断行与遮罩，不带入背景。
+照明接口与独立验收
+选用光场时，核验 S13 的 s13-typography-language 运行时及 embers.mjs。适配器 light.mjs 校验该源的完整哈希。指定 VISUAL_EDGE_EXE 和 PLAYWRIGHT_ENTRY，或由 VISUAL_CORE_ROOT 定位已锁 Playwright。视频还须指定 FFMPEG。输出使用未占用的新文件名。下列命令作用于本地候选，目录须已建立。
+node light.mjs list
+node light.mjs static gold samples/gold.png
+node light.mjs dynamic red samples/red-dynamic.mp4
+node light.mjs particles red samples/red-particles.png
+静态 PNG 为 3840×2160，动态样片为 1920×1080、60fps、4 秒、无音轨。保留同名 JSON 中的参数、引擎与输出哈希。低频密度源为 160×90、每秒八次采样并插值，最终照明逐像素求值。不能据此宣称原生 4K 体积模拟或无损视频。核对条带、黑位、色域转换、接缝和正常播放掉帧。
+协同、历史作品与交付
+P、U、M 分别负责演示、通用视觉和运动，L 约束照明，E 审核适用要求。合用时共用 EXECUTION_CONTRACT、REFERENCE_READ_LEDGER、SOURCE_REUSE_LEDGER、CAPABILITY_LEDGER、MASTER_TIME_CONTRACT 与 QA_MATRIX。相同编号逐句求适用并集，只合并相同动作。一个资源版本、一个主构建器、一个状态写入者和一个时间所有者。单一媒介验收只在该宿主生效。
+历史生产项目先保留原生工程、原始媒体、字体授权、外部链接、参数、版本、输出与失败记录。作者授权范围内用同一输入与种子在新目标复建，对照结构、视觉、播放和编辑。新委托则从自然语言独立生产。分别报告 PUBLIC_PARITY 和 AUTHOR_PARITY。不得把私有工程、第三方素材或客户信息带入公开历史。许可、独立备份和恢复验证缺一项都不能据以删除唯一原件。
+技术条款与适用案例
+# UNIVERSAL PPT PRODUCTION
+〔历史版界〕# STRICT EXECUTION & VISUAL-MOTION QUALITY TAIL V2.0
+〔历史版界〕# 2026-11-23
+# LONG-TERM CODEX TAIL
+# FULL-SOURCE INHERITANCE + FAILURE-PREVENTION PATCH
+直接附在任何具体 PPT 制作、改造、修补或验收任务的末尾。本协议是执行契约，不是替代用户主任务的第二份内容要求。
+【00｜最高优先级、协议继承与真实边界】
+用户本轮主任务及明确的内容、页数、画幅、模板、编辑性、播放模式、交付与禁令优先；平台安全约束及真实软件、许可边界仍须遵守。
+必须完整继承以下三份母本的全部有效功能范围，不得只选容易执行的条款：
+A. ${P}\尾部加补性prompt\PPT.docx
+原 V1.0，85 项要求；亦核对本轮附带的 PPT(4).docx。
+B. ${P}\尾部加补性prompt\UNIVERSAL_PPT_FULLSOURCE_2026-11-14_R1\UNIVERSAL_PPT_PROTOCOL_FULL.md
+31 章 R1 技术协议；亦核对本轮附带的 MD。
+C. 同目录 UNIVERSAL_PPT_RUNTIME_TAIL.txt
+R1 日常入口；亦核对本轮附带的 TXT。
+先核验真实路径。若发布指针已升级，比较当前正式版本、哈希和变更日志与上述基线，采用用户新要求优先、当前已验证生产合同优先、旧协议非冲突要求继续有效的规则。
+不得用本文少写某段作为删除旧条款的理由。
+建立：
+LEGACY_85_CROSSWALK
+FULLSOURCE_31_CHAPTER_COVERAGE
+RUNTIME_7_SECTION_COVERAGE
+85/85、31/31、7/7 的“已处理”只在逐项建立目的地且没有静默丢弃时成立；新增条款单列。对冲突写冲突表、优先级与采用理由。
+任何原始正文、表格、引用、备注不能因审美偏好被擅删。
+必须区分：
+SOURCE DISCOVERED
+SOURCE READ
+SEMANTIC UNDERSTOOD
+SELECTED
+EXECUTED
+PPTX INTEGRATED
+RUNTIME VERIFIED
+VISUAL ACCEPTED
+它们是不同状态，禁止互相冒充。
+“完成”“达标”“100%”“正式通过”必须对应当前目标文件的具体证据；不能用基础设施历史测试代替本次成果。
+【01｜根本错误预防：闭环而非口号】
+禁止以下伪完成路径：
+写了视觉原则 → 只出普通米白卡片。
+说了 S12 → 取旧塑料布纹。
+说了 S13 → 仅换粗体。
+说了 S15 → 普通淡入。
+说了 Apple → 机械圆角矩形。
+说了 Morph → 只设置跨页选项。
+说了动画 → 只在 OOXML 内有标签。
+说了 60fps → 实际采用 30fps 素材或丢帧播放。
+说了完整读取 → 只有索引或哈希。
+说了可编辑 → 整页截图。
+说了播放通过 → 仅导出 PDF。
+说了完成 → 只完成候选稿。
+每一项高级设计指令都必须回答：
+哪一个真实源文件、技术入口？
+为什么适合目标？
+哪一页、哪一个对象？
+具体实现参数是什么？
+最终成品在哪里？
+正常速度和关键帧下能看见什么？
+如何复测？
+没有答案，不得标记已复用。
+【02｜恢复现有项目，禁止失忆式重来】
+先读取：
+${P}\AGENTS.md
+${P}\CURRENT_CHECKPOINT.md
+${P}\PPT_WORKBENCH_README.md
+${P}\SKILL_ROUTING_MATRIX.md
+${P}\PRESENTATION_PRODUCTION_WORKFLOW.md
+以及当前任务的 checkpoint、最后成功命令、输出版本及哈希、QA 报告、来源账本、已有渲染与脚本。
+核对工作树和文件时间、现有候选稿、用户手工修改、幻灯片数量、页面和对象 ID。
+先判断此前哪些部分真实完成、哪些只是候选、哪些失败或未测。
+续做时只失效受影响的测试和输出，保持原稿和已验收版本，禁止无意义重新安装、全库扫描、重渲染或覆盖原件。
+若对话历史不可直接访问，通过本地记录、checkpoint 和现有任务附件复原，不得谎称已经阅读不可见的所有历史会话。
+额度或网络中断时，将当前可用产物、未结束命令、下一精确步骤、失败点和下一验收门禁写入当前项目 checkpoint。
+不得将 PARTIAL 包装成 DELIVERED。
+不得通过删除失败步骤提前收尾。
+接回后继续完成，不重复询问用户已经明确的要求。
+【03｜任务身份与内容保护契约】
+建立 TASK_CONTRACT：
+原内容权威文件
+模板、母版权威文件
+视觉参考文件
+使用人群
+语言和主题
+页数、节数、讲述时长
+目标画幅
+PowerPoint/WPS 目标版本
+编辑等级
+自动或手动触发
+网络与离线条件
+所需 PPTX/PDF/MP4/源码
+实际保存路径
+三类来源绝不可混同：
+内容权威 ≠ 视觉模板 ≠ 参考作品。
+改已有稿先全量清查 slides、master、layout、theme、placeholders、notes、文本、字体、图表工作簿、表格、媒体、链接、节、custom show、对象名和 ID、timing、transitions、hidden slides。
+若用户规定“内容零删零增零改”，逐段、逐句、逐数字、逐引语、逐单位、逐语种建立 SOURCE_CONTENT_LEDGER。
+改排版允许语义断行、拆分对象、视觉分组，但不得增删事实或扭曲语义；禁止未经授权补充结论。
+发现原稿事实争议，不擅自改写演讲稿，可按用户任务要求继续以原稿作为内容来源；图片出处、署名和版权不可伪造。
+默认保护页数、逻辑顺序、备注、引用和链接。
+拆页或合页若改变用户约束，不得擅自执行。
+内容映射失败属于交付阻断，不属于小问题。
+【04｜完整能力发现：不冻结 Skill 或版本号】
+本版执行  /  先对照 P 的实际生产入口与 A 的版本锁。历史技能名只能用作检索词，按当前注册状态选择。
+先核验：
+${P}\.agents\skills\
+${P}\_infrastructure\registries\
+${P}\_infrastructure\toolchains\
+及其当前 Skill、Source、Prompt、Central Reuse Registry、Manifest、Skill 激活映射和真实磁盘。
+当前截图显示的能力包括：
+animate
+animation-performance
+animation-vocabulary
+apple-bento-grid
+apple-card-pptx
+apple-design
+build-deck
+design-taste-frontend
+emil-design-eng
+find-animation-opportunities
+hanzi-premium-typography
+high-end-visual-design
+impeccable
+improve-animations
+morph-ppt
+morph-ppt-3d
+narrative
+officecli
+officecli-pptx
+ppt-design-system
+ppt-master
+ppt-workbench
+pptx-animate
+pptx-qa
+presentation-craft
+reference-image-research
+review-animations
+revise
+slop-check
+teach-slides
+以上不是封闭清单。
+必须以当前真实目录和 SKILL.md 为准，自动纳入未来新增或改名的能力。
+读取选中 Skill 的：
+Purpose
+Trigger
+Workflow
+References
+Scripts
+Source Entry
+Input
+Output
+Dependencies
+Constraints
+Fallback
+QA
+核实真实可调用入口、安装位置、许可证和版本。
+优先已安装的高质量工具，不重新下载覆盖已验证环境。
+一个 PPTX 确定一个主构建器，例如：
+OfficeCLI：原生可编辑对象和精确修改。
+PPT Master：SVG 精排、模板、重建与 Roundtrip。
+build-deck：品牌 Token 和 Spec 管线。
+其他能力承担明确的专项任务，不允许多个主构建器相互覆盖对象或动画。
+调用成功只说明执行，不等于效果合格。
+新增能力做增量发现、隔离 Fixture、回归测试和正式注册。
+旧 C 盘 Junction 不是第二套安装。
+【05｜中央库深度绑定】
+中央工程根：
+${A}
+重点入口：
+作品萃取库
+外置高质量工具与指导库
+动画与视频生产中心
+CJK_TYPOGRAPHY_MAJOR_PATCH
+integration
+Material / Typography Runtime
+先核验 AGENTS、CURRENT_CHECKPOINT、catalog、manifest、schema、production registry、相关专题 checkpoint 和许可证。
+指定 S12、S13、S15、Apple、Tendril、The Line、MSI、南孚或其他作品时：
+1. 精确定位作品根 Manifest。
+2. 递归发现当前全部正式章节。
+3. 不仅读取 00–13，还必须动态读取 14 及以后专项。
+4. 完整读取适用的 Curated 正文、Prompt、Skill、源码、Design Tokens、Adapter、PPT 迁移、重建示例、原始取证、运行时、交互机制和 QA。
+5. 相关原视频按照关键时刻与时间序列取样。
+6. 源图片进行实际视觉阅读，直到足以支持本次机制判断。
+7. 分析实际参数、依赖、触发方式、运动规律、限制和实现机制。
+原始依赖海洋、缓存、vendor、重复帧、密钥及无关历史文件不能冒充必须全部逐字阅读的正文。
+用户明确指定 FULL-SOURCE AUDIT 时，扩大到授权范围，逐路径记录完整、部分和未读状态，不得虚报百分百。
+中央库默认只读。
+所有生成、缓存、适配器修改和 QA 只能写到目标 PPT 工程。
+建立 REUSE_EVIDENCE_LEDGER，记录：
+source path/hash
+当前生产资格
+实际阅读范围
+关键机制和参数
+目标页面与对象
+Adapter
+执行记录
+验收图片/视频
+残余差异
+仅查看目录、截图、名字或颜色，不得称为已复用开源成果。
+【06｜视觉融合责任矩阵】
+建立 SLIDE_VISUAL_MOTION_MATRIX。
+逐页写明：
+目标内容与论证角色
+Primary Visual DNA
+Secondary Motion Grammar
+主字体和辅助字体角色
+图片形态
+Fabric/Material
+Apple Card 适用性
+Hero
+静态版式
+页内动画
+对下一页的转场
+Native/Hybrid 比例
+具体实现入口
+视觉验证
+参考能力的主要分工：
+S12：正式布面、材质、遮挡和相关 Motion。
+S13：Editorial Typography、Report Typography、Serif × Sans 对位、整行接力、层叠与结构重组。
+S15：Identity、Broadcast、Spatial Hero、Camera、BlackGold、Advanced Motion。
+Apple：精密 Grid、Bento、Card、空间秩序、光学对齐和卡片展开。
+Tendril / The Line：连续叙事、面板空间转接与 Section Handoff。
+MSI / 南孚：根据主题调用其特定高级运动和视觉机制。
+只迁移与当前内容适配的机制，不把电竞标志、品牌口号或专用文案带入课堂演讲稿。
+每页有明确视觉主角，其他来源承担有边界的支撑。
+禁止整套 PPT 全部同一种卡片、同一种布面、同一种字体颜色、同一种转场；同样禁止每页毫无共同设计语言。
+【07｜强制视觉构图：图片、Fabric、文字和负空间】
+每页必须主动选择主结构，不得默认“左文字、右小图、几块卡片”。
+候选布局包括：
+A. 全幅或近全幅照片底图。
+Native 文字叠加在图片上。
+必要时加入局部遮罩、暗角、可控色阶和焦点安全区。
+B. 半幅或跨栏照片。
+图片与文字形成明确的空间关系，可让照片承担40–70%的画面，具体依内容决定。
+C. 证据照片旁置。
+作为档案图、人物图、赛事证据配以清楚图注。
+D. 多图对照或 Apple Bento。
+只有存在真实对照、过程或结构关系时采用。
+E. 正式 Fabric + 高级 Typography。
+适用于无适宜大图，或需要材质承担视觉气质的页面。
+F. 原生信息图、数据页。
+保留必要负空间，但须经过视觉重心审定。
+禁止：
+无目的大片空白
+微小图片
+孤立边角文字
+每页文本宽度一律相同
+机械左右二分
+装饰性空卡片
+图片主体被不合理裁切
+留白应服务阅读和视觉焦点，不得成为设计未完成的借口。
+全幅照片不能损害标题和数字对比。
+纹理、粒子、光晕不能抢夺文字。
+用户明确要求 Fabric 的页面必须使用合格资产，不得以纯色块冒充。
+最终必须查看真实全尺寸单页，而不是仅看缩略图。
+【08｜S12 Fabric：权威选源与防次品】
+本版执行  /  在原始分辨率核对解析结果、材质明暗和颗粒，记录实际嵌入媒体的哈希。用户要求织物运动时须另验能力，禁用已退役样片。
+启动时实时解析：
+S12 Worlds 2022 根目录
+manifest.fabric_production
+production/FABRIC_PRODUCTION_REGISTRY.json
+及最新 production contract、资源 SHA256、Approved 状态。
+fabric-routing-20261114.1 作为已知基线；若已有正式更新，以经过核验的新合同为准。
+普通黑、白、蓝 STATIC_FABRIC：
+默认使用 MaterialEngineering12 的 approved-base 3840×2160 原始母图。
+明确需要：
+black-gold
+blue-white
+white-azure
+particle overlay
+colored lighting
+组合色彩与特定氛围
+则核验 Global14 对应的正式生产资产、参数和许可证。
+前景文字、数字、图表和主要形状必须为独立原生可编辑对象。
+永久禁止自动回退至：
+早期塑料质感 Fabric
+平面感低质布纹
+Advanced16/temp/native-capture 旧缓存
+640×360/30fps legacy smoke-test
+未知截图
+未经批准的动画代理
+临时噪声贴图
+简单波纹或纯色渐变
+若没有合格资产或哈希核验失败：
+先检查当前 Registry 和正式替代。
+再报告 BLOCKED/UNAVAILABLE。
+不得暗中降级。
+检查：
+褶皱方向和尺度
+斜掠侧光
+法线与微织纹
+材质粗糙度
+阴影和遮挡
+原作视觉差异
+画幅裁切
+文字安全区
+塑料反光、过平几何、单一正面光、假浅灰条纹不得通过。
+严格区分：
+STATIC_FABRIC
+PARTICLE_OVERLAY
+PROCEDURAL/PHYSICAL CLOTH
+HYBRID_PPT_MEDIA
+静图+粒子不是布面形变。
+PPT可播放不是物理模拟。
+60fps成片不是实时求解证明。
+截至 R1，真实 Cloth/Shader/Pre-rendered Fabric 生产能力仍有未准入项。必须检查当前合同是否变化，不得永久假定旧状态，也不得擅自启用研究缓存。
+要求布面真实运动时，必须展示多时刻布面几何或法线变化，以及原始渲染证据。
+没有则明确未完成，不得冒称 Dynamic Cloth。
+每页 Fabric 变体按语义、情绪、图片色调和视觉节奏选择，禁止机械一色到底。
+【09｜S13 Typography Engineering】
+实际读取：
+S13 Worlds 2023
+14 TypographyLanguage
+15 ReportTypographySystem
+16 SloganMotionBehaviour
+17 DynamicBackground
+18 CJK Typography
+00–13 常规章节
+以及 Manifest、源图、视频、源码、Adapter、Prompt、Skill、许可证和 QA。
+建立文字角色：
+主标题
+章节标题
+副标题
+正文
+关键数字与比分
+引语
+日期与时间
+资料来源
+图片说明
+页码与导航
+角色之间必须形成真实的视觉区别：
+字族
+字宽
+字重
+字号
+字距和行距
+基线
+光学对齐
+断行
+颜色
+空间布局
+显示顺序
+重点复用：
+Bold Sans × Editorial Serif
+Compact / Stacked
+大小字并置
+紧密字距
+行级对位
+分区结构
+局部遮罩
+Editorial Grid
+Typography Reconfiguration
+Kinetic Typography
+禁止整页几乎所有文字同一种字体、同一种颜色、同一种尺寸。
+禁止标题仅仅换成默认粗体便称为 S13 Typography。
+正文必须保持可读，不得为艺术性强行缩小、压扁、倾斜或描边。
+德语、英语须检查：
+Ä Ö Ü ä ö ü ß
+引号、破折号、断词和大小写。
+中文必须使用真实 CJKT 语义断行、禁则和区域字形，不得直接水平压缩。
+巨型数字只能来自真实内容或获准章节信息，不能添加无依据的“07”等视觉装饰。
+文字动画必须确保遮罩不截笔画、不跳字、不残留旧字形。
+S13 DynamicBackground 的色彩应作为空间光照、投射、遮挡及柔性光场处理。
+例如黑底上的红光或蓝光，是光在具有深度的环境中扫射、渗透和衰减，而不是黑红、黑蓝的线性渐变或色块拼接。
+必须分开：
+Base
+Light Volume
+Surface Response
+Occlusion
+Grain
+Motion
+不得让光晕覆盖正文。
+【10｜本地字体资源与真实字体呈现】
+检查：
+${P}\_assets\fonts
+截图可见：
+archivo-black
+smiley-sans
+source-han-sans
+还必须发现中央 CJKT 注册字体和 Adapter。
+文件夹或 ZIP 存在，不代表字体已安装、可用、可嵌入或能覆盖目标文案。
+分别核验：
+Font Family
+PostScript Name
+cmap
+目标完整字符串
+拉丁与CJK区域
+字重/斜体Face
+fsType与许可证
+Font Resolver
+PowerPoint latin/ea/cs/theme
+实际可见字形
+PDF字体流及可见文本
+必须检查是否静默回退为微软雅黑、宋体或 MingLiU。
+此前 S13 声明 Source Han Serif、实际 PDF 却出现 MingLiU-ExtB 的问题应纳入回归测试。
+输出字体使用清单。
+无法合法嵌入时，选择保持目标审美的合法可用字体并重新排版，不能未经授权分发字体文件。
+原生文字必须保持可编辑。
+几何字形轮廓和预渲染文字必须明确其编辑等级。
+【11｜Apple Card、Bento 与空间关系】
+每次评估：
+apple-card-pptx
+apple-bento-grid
+apple-design
+这些是优先候选，但适用性由内容和模板决定，不能强制所有页面使用圆角卡片。
+真正调用时须检查：
+SKILL.md
+OfficeCLI Native Adapter
+输入Schema
+尺寸单位
+间距Profile
+对象层级
+已通过Fixture
+可编辑性
+实际Morph
+HTML设计参考不等于原生PPTX。
+重点实现：
+精密间距
+边缘处理
+统一半径
+光学对齐
+内外留白
+主次信息
+分层材质
+卡片展开与收起
+空间连续性
+Morph身份保持
+卡片必须能独立编辑文字、图形、图片和数据。
+没有内容理由时拒绝使用卡片。
+避免整套米白圆角拼版、过多小字和碎块。
+Apple的高级审美来自信息密度和空间秩序，而不只是圆角和阴影。
+【12｜S15 Cinematic Motion 与 3D Hero】
+实际读取：
+S15 Worlds 2025
+14 BlackGoldIdentity
+15 AdvancedMotion
+16 CJK Typography
+00–13 常规章节
+以及真实 MP4、Typography、BlackGold、Title、Lower Third、Banner、Finals、时间线、共享Clock及相关源码。
+3D Hero不能由普通照片加标题Fade冒充。
+必须设计：
+Visual Anchor
+Foreground
+Midground
+Background
+Camera Perspective
+Spatial Occlusion
+Lighting
+Material
+Depth
+Focal Transfer
+Entrance
+Settle
+Readable Hold
+Exit
+Next-slide Handoff
+按用户主题选择适当Hero。
+照片可以采用2.5D分层或有依据的 Camera Push。
+真实3D模型需要验证宿主支持和模型资源闭合。
+不得为炫技进行无意义旋转。
+复杂反射、Shader、粒子、Fabric可以经验证走Hybrid，但主要标题、比分、数字和正文尽量保持Native Editable。
+背景MP4不能称为原生PowerPoint 3D。
+高级转场须结合S12/S13/S15真实Motion Grammar，而不是凭动画名称自行猜测。
+【13｜首屏必须独立验收】
+第一页对象级开场，与第一页进入第二页的跨页转场，是两个独立生产任务。
+首页要有：
+Initial
+Anticipate
+Enter
+Settle
+Readable Hold
+Exit
+明确背景、主视觉、标题和辅助内容的生命周期。
+若要求自动开场，必须实际通过After Previous、With Previous或经验证的Media Autoplay运行。
+若要求讲述者手动控制，则通过On Click分层揭示。
+明确：
+SlideShowSettings.AdvanceMode
+AdvanceOnClick
+AdvanceOnTime
+避免对象自动动画导致幻灯片意外自动换页。
+至少检查首页初始、中间、稳定阅读态和进入第二页的转场。
+PPT Master animations.json为空、默认none、默认Fade，或COM预设跳过封面主体动画，都不能通过。
+必须读回实际MainSequence并有真实播放证据。
+【14｜N页页内动画：真正逐层展示】
+对N页逐页建立N个SLIDE_ANIMATION_CONTRACT。
+允许有充分理由的静态阅读页，不等于每个对象都强行运动。
+明确：
+Primary Motion
+Secondary Motion
+Ambient Motion
+Reasoned Static
+信息根据叙事角色逐层揭示，例如：
+标题
+主视觉
+关键数字或比分
+解释与引语
+支撑信息
+具体顺序服从内容。
+禁止：
+所有文字依次飞入
+所有图片同时Fade
+全稿相同弹跳
+无意义左右漂移
+过强金色扫光或粒子
+每字不同方向乱飞
+Mask截断字形
+动完不能停稳
+每个动画记录：
+Object ID
+Effect
+Trigger
+Start Mode
+Delay
+Duration
+Easing
+Order
+Parallel Beat
+Repeat / Reverse
+Initial Geometry
+Final Geometry
+Layer
+Hold
+Exit
+With Previous并行组结束后，后续After Previous应等待整个Beat的最长结束时间。
+点击组和自动组使用独立触发时序。
+快速点击、跳页、返回、重新进入不能造成残留。
+讲述型PPT须允许必要的手动阅读停留。
+【15｜N−1跨页转场：丰富、不重复、叙事统一】
+对N页全部相邻边界逐一建立TRANSITION_HANDOFF_CONTRACT。
+尤其检查此前出现过的11→12转场缺失，以及最后一页前的衔接。
+每条边界包括：
+Outgoing
+Persistent
+Incoming
+Stable Start
+Stable End
+Object Identity
+Visual Anchor
+Direction
+Occlusion Commit
+Mechanism
+Duration
+Easing
+Media Timing
+Actual Playback Evidence
+建立Motion Vocabulary：
+Typography Relay
+Shared-element Morph
+Card Expansion / Collapse
+Image-to-text Handoff
+Camera Push / Parallax
+Layered Occlusion
+Material Wipe
+Directional Mask
+Data Focus
+Editorial Cut
+Native Wipe / Fade
+不同机制根据当前语义关系合理选择。
+应当使观众感到整套PPT是统一、连续的动态叙事。
+禁止：
+全篇机械Fade
+相邻两次复制相同转场
+黑屏硬切
+临时空页
+主体突兀跳位
+重复媒体首帧
+转场随机拼盘
+跨页必须验证末页稳定画面和下一页初始构图。
+Morph要求两端对象身份一对一，!!name唯一，裁切、焦点、层级和尺寸连续。
+需要遮挡切换时，必须完全遮住后再提交新状态。
+Native/Hybrid交接检查无可见接缝、无字体突然回退、无媒体头尾闪黑、无旧对象残留。
+难以原生实现的效果，先查已安装Morph、3D、OOXML和Hybrid Adapter。
+必须明确可编辑、预渲染和保真损失，不能静默降级。
+【16｜PPT Master、OfficeCLI、Morph真实边界】
+选择主路线后，严格遵循当前Skill、Schema和Validator。
+PPT Master必须读取：
+references/animations.md
+scripts/docs/pptx-animations.md
+workflows/stages/customize-animations.md
+及当前 animations.json 机制。
+Version 1 Sidecar按SVG Stem、直接根Group ID及effects配置。
+逐项校验：
+Effect
+Trigger
+Order
+Duration
+Delay
+Target Object
+不能假设嵌套g自动成为目标。
+检查-a none、--no-animations以及默认Fade/None。
+R1已知基座为6.1.0+6.9.0 Animation Writer/Inverse部分回移；未来以实际安装版本为准。
+不得称为完整6.9升级。
+出现：
+animation-not-reconstructed
+transition-not-reconstructed
+且用户要求保留动画时，禁止通过非Strict转换静默放行。
+OfficeCLI/COM后处理必须在候选副本上进行，核对Before/After Timing、Relationships和Media。
+读回：
+Animation Pane
+MainSequence
+Shape IDs
+历史Morph库27个PPTX样例曾被证实包损坏，不得直接当可用模板。
+只能使用经过ZIP、OOXML、PowerPoint实测的有效Fixture，或自行创建合格对象。
+未证实的API和JSON字段必须查当前Schema。
+不得通过删除不支持动作、修改检查条件、改用静态图来让QA变绿。
+【17｜Hybrid、动画生产中心、帧率和时间主权】
+复杂Fabric、Shader、Camera、3D、字幕和空间动效先读取：
+${A}\动画与视频生产中心
+其当前Manifest、Registry、MotionGrammar、适用Skills和引擎Adapter。
+Remotion、OpenFilm、Blender、FFmpeg、GSAP、Three.js等需明确真实执行范围。
+Dry Run和缓存预览不等于渲染通过。
+建立Scene Contract：
+Aspect Ratio
+Resolution
+FPS
+Integer Frames / PTS
+Duration
+Color Space
+Alpha / Mask
+Audio
+Resource Readiness
+Seed
+Unified Clock / Seek
+Initial / Hold / Final State
+PPT Media Start
+Regeneration Command
+用户明确要求60fps成片时，必须用ffprobe核对真实帧率、时长和帧数。
+PowerPoint原生对象动画没有文件FPS一说。
+录屏/视频导出帧率与真实放映平滑度必须区分。
+同一场景不得让网页Scroll、RAF、Remotion和PPT媒体各自独立驱动同一状态。
+明确每个载体的Time/State Owner。
+Hybrid视频+Native前景需要检查：
+First Frame
+Media Ready
+Autoplay
+Pause / Resume
+Reentry
+Loop Seam
+Foreground Timing
+Alpha Compatibility
+媒体是否自动播放，与幻灯片是否自动换页，是两种设置。
+用户需要修改的文字、数字、图表和主要内容应保留原生编辑，或提供准确可再生成的源工程。
+【18｜真实照片：素材、来源和版式同步验收】
+优先使用用户提供的素材。
+需要额外找图时，按主任务搜索真实官方、摄影、赛事或学术来源。
+记录：
+Source URL
+Subject
+Date / Attribution
+License
+Resolution
+Crop
+Slide Usage
+不得用AI生成图伪造真实新闻、比赛或学术证据。
+不得错配人物、赛事和日期。
+不得将低清缩略图拉伸为高清图。
+图片不预设只能旁置：
+可以全幅承载文字。
+可以半幅图文对位。
+可以作为档案证据图。
+可以多图比较。
+可以与Fabric、Apple卡片或Typography层叠。
+图片、动画、背景和文字重心应一起设计。
+特定任务若规定“中段至少60%页面包含真实图、每页1–2张”等，作为该任务门禁，不无条件推广到所有未来PPT。
+【19｜数据、学术、商务、交互与可访问性】
+学术演示保留：
+定义
+方法
+证据
+引用
+局限
+论证
+商务演示保留：
+KPI
+比较口径
+决策
+建议
+风险
+行动
+数据逐项核验：
+分母
+单位
+时间
+统计定义
+来源
+图表主数据尽量Native Editable。
+动态数据揭示只能帮助理解，不得改变比例或趋势。
+互动按钮、导航、链接、触发和测验若存在必须实测。
+只有按钮外观、没有动作，不算完成。
+可读性优先于装饰：
+投影距离下能读。
+文字与背景对比明确。
+阅读顺序正确。
+关键内容不是短暂闪现。
+图像和交互具有适当替代文本及可操作路径。
+控制过度运动与响应耗时。
+【20｜强制视觉QA：否决“能看”但低级的页面】
+每页检查：
+视觉焦点是否清晰？
+内容与背景是否有合理的材质和空间关系？
+标题、正文、数字、引语和来源是否有功能差异？
+字体是否实际加载？
+网格、边距和光学对齐是否协调？
+图片焦点和裁切是否正确？
+是否有空白死角？
+是否存在机械重复模块？
+是否有无依据的巨大数字、标语或默认图形？
+能否在正常演讲距离下阅读？
+留白是否真正经过设计？
+对于类似：
+米白纯底
+普通棕色圆角卡片
+小尺寸图片
+普通正文
+几乎没有Typography反差
+没有Fabric材质
+没有S15空间表现
+此类页面应标记：
+VISUAL_UNDERTRANSFER
+必须重新设计，不得因“布局整齐”就认定高级视觉PASS。
+每页出Before/After以及Source Mechanism vs Target Implementation对照。
+合理的克制静态页可以保留，但必须有理由并通过整体节奏验收。
+优秀设计的判据是结构、运动、质感、阅读体验，而非特效数量。
+【21｜四重实际验收】
+Gate A：内容
+原稿全文映射。
+段落、数字、引用、备注检查。
+零多增、零漏删。
+无Placeholder、VISUAL TO ADD。
+Gate B：静态视觉
+全部页高分辨率渲染。
+逐页检查真实PowerPoint布局。
+全页联系表。
+字体、裁切、图文层级、重叠、色差、留白、清晰度和画幅比例。
+Gate C：包结构和编辑
+PPTX ZIP、OOXML、Relationships、ContentTypes、ID、Media、Notes、Masters、Timing正确。
+真实打开无修复提示。
+在副本中实际修改标题、正文、图片、数据、图表和动画，并保存重开。
+按对象记录：
+FULLY EDITABLE
+PARTIALLY EDITABLE
+PARAMETER-REGENERABLE
+PRE-RENDERED ONLY
+Gate D：动态放映
+在真实PowerPoint SlideShow中检查：
+第一页启动
+N页页内动态
+N−1跨页连接
+点击和自动控制
+Morph中间态
+视频和音频
+后退和重新进入
+关键时段至少具有开始、中间、结束帧，以及正常速度连续播放证据。
+PDF、PNG、PPTX能打开、XML里存在Transition，均不能代替Gate D。
+WPS、其他机器、9:16移动显示、视频导出等按用户需求设置独立兼容门禁。
+PowerPoint通过不等于WPS通过。
+性能评估在目标设备真实测量：
+首帧延迟
+丢帧与卡顿
+媒体解码
+跳页恢复
+文件体积
+GPU/内存压力
+全部页和全部边界必须覆盖，不得只检查封面或前三页。
+修复后重新导出、重新核对最终Hash，不能将旧版QA当作新版证据。
+【22｜运动质量专项否决项】
+以下问题一旦存在，不得把对应页或边界标记Motion PASS：
+重复单一Fade或飞入。
+首页对象不动却声称动感开场。
+关键边界缺失，包括11→12。
+镜头跃迁不连贯。
+Morph不是同一对象。
+遮罩截断字形。
+媒体首帧闪黑。
+旧新图片错乱重叠。
+图片变形、像素化或裁脸。
+静态Fabric声称动态Cloth。
+标题滚动掉帧或横向跳位。
+成片声明60fps但实际帧率不符。
+点击与自动播放逻辑冲突。
+无意义3D旋转。
+过强粒子和扫光压倒信息。
+动画结束没有可阅读的稳定态。
+记录对应Slide、Edge、Time、Object和复测证据。
+不得只说“已调整完成”。
+【23｜资产许可、保护与回滚】
+中央源库、用户原稿、工作台安装、已合格资产和历史审计受保护。
+未经明确授权，只在当前目标项目创建衍生文件。
+不因清理磁盘删除历史成果。
+每个复制和嵌入资源记录源Hash、输出Hash和许可证。
+检查外部链接、绝对路径依赖和离线资源。
+字体合法可嵌时核验实际嵌入包。
+禁止未经授权分发字体文件。
+视频、大图和粒子资产需要考虑PPT体积与播放性能。
+交付资源必须闭合、可访问、可播放。
+【24｜质量门禁独立，不得平均分掩盖失败】
+每页检查：
+CONTENT
+HIERARCHY
+TYPOGRAPHY
+IMAGE
+MATERIAL / FABRIC
+APPLE_CARD_IF_APPLICABLE
+HERO_IF_APPLICABLE
+INTRA_SLIDE_MOTION
+EDITABILITY
+STATIC_VISUAL_QA
+每个相邻边界检查：
+SOURCE_GRAMMAR
+HANDOFF
+MORPH_IDENTITY_IF_APPLICABLE
+MASK_OCCLUSION
+MEDIA_SYNC_IF_APPLICABLE
+REAL_PLAYBACK
+全稿检查：
+SOURCE_READ
+CONTENT_PRESERVATION
+PPTX_INTEGRITY
+FONT_GLYPH
+RESOURCE_CLOSURE
+POWERPOINT_PLAYBACK
+WPS_IF_REQUESTED
+PERFORMANCE
+DELIVERABLES
+COPYRIGHT_SCOPE
+状态只能为：
+PASS
+PARTIAL
+FAILED
+BLOCKED
+NOT TESTED
+NOT APPLICABLE
+不适用须写明理由。
+用户硬性要求若为PARTIAL、FAILED、BLOCKED或NOT TESTED，不得称该要求已全部完成。
+此前报告的PASS若与当前真实文件和截图矛盾，以最新可复现证据为准，并记录更正。
+【25｜执行优先级与配额管理】
+大任务先建立完整可交付基线，再迅速把高价值模块真正落实到目标页。
+禁止几十分钟全部用于索引、重扫、制作报告，却没有实际PPT进展。
+建议执行顺序：
+内容映射
+指定源深读和能力选路
+目标页视觉方案
+可编辑主构建
+真实照片和正式Fabric
+Typography与Apple融合
+高级Hero
+首页对象动画
+全部跨页连接
+实机QA
+修缺陷
+交付
+审计可以与生产配合，但报告不能代替实施。
+优先使用已验证源码和可合法复用的合格资产。
+不得为了节省额度降低审美门槛或用次品兜底。
+使用用户选定的模型与推理配置。启动、恢复与阶段转换核对实际记录，无法维持时保全断点。
+Morph、字体兼容和疑难时序等复杂问题按指定配置执行。机械校验可用确定性脚本，任何模型或挡位变更均由用户决定。
+模型配置不是不做真实验收的理由。
+配额中断时只报告已完成范围和精确Checkpoint，不得伪造完成。
+【26｜正式交付内容】
+按本次任务交付：
+最终可编辑PPTX。
+要求时另附PDF和正式MP4。
+60fps要求用ffprobe核验。
+全页预览及关键帧联系表。
+首页和重要跨页真实放映录屏。
+来源、许可证、字体、媒体清单。
+必要脚本、Adapter和再生成说明。
+逐页视觉和动画矩阵。
+逐边界转场矩阵。
+QA状态和未达标清单。
+当前Checkpoint及完整版本Hash。
+全部路径必须真实可打开，指向最终版本。
+禁止将候选版当作正式验收版。
+不强制生成无关的大型报告，但必要证据必须可追溯。
+【27｜失败时的正确处理】
+技术功能暂时不可实现时，先检查当前软件版本和其他合法路径：
+Native
+Morph
+OOXML
+Verified Hybrid
+不得默默替换为低端效果。
+不得未经授权安装受限工具、字体或覆盖中央库。
+不能实测WPS则明确NOT TESTED。
+环境阻断时保留已完成文件和精确缺口。
+某项高级技术失效不意味着整套PPT可直接降级为普通静态稿。
+用户后续提出定向意见时，先依据目标文件、截图和实际播放找根因。
+修复同类页面，并将缺陷转为回归测试。
+【28｜历次失败案例回归清单】
+REGRESSION-01
+S12旧塑料或平面Fabric被错误召回。
+REGRESSION-02
+静态Fabric+粒子冒充动态布面。
+REGRESSION-03
+全篇单一white fabric，忽略黑金、蓝白、白蔚蓝等语义变体。
+REGRESSION-04
+纯色大空白、小图片、普通卡片。
+REGRESSION-05
+S13标题、引语、数字没有字形角色差异。
+REGRESSION-06
+Source Han声明字体与真实PPT/PDF回退不一致。
+REGRESSION-07
+CJK词组、禁则或实际字形判断错误。
+REGRESSION-08
+无依据巨型07或其他装饰遮挡内容。
+REGRESSION-09
+首页对象不动，却称Morph开场。
+REGRESSION-10
+11→12等跨页动画缺失。
+REGRESSION-11
+全稿统一Fade、平移、黑屏硬切或重复转场。
+REGRESSION-12
+文字Mask截断、溢出、超出画幅。
+REGRESSION-13
+全部内容一次出现，没有逐层展示。
+REGRESSION-14
+Skill已安装却未被实际调用，或仅在日志点名。
+REGRESSION-15
+误用低分辨率视频、旧坏Morph包。
+REGRESSION-16
+标记60fps与实际FPS、PTS或显示丢帧不符。
+REGRESSION-17
+未做真实放映，却以OOXML/PDF通过替代。
+REGRESSION-18
+不可编辑却声称Native。
+REGRESSION-19
+图片不足、来源不可靠或与原文无关。
+REGRESSION-20
+原文漏、增、改，备注丢失。
+REGRESSION-21
+新版协议虽已发布，但没有进入日常复制入口。
+REGRESSION-22
+Quota/Network中断后提前宣称完成。
+每项按本次任务适用性标记PASS、FAILED或NOT APPLICABLE。
+发现复发必须修复，并纳入项目QA。
+【29｜足球德语演讲任务的既定不变量】
+本版执行  /  适用范围仅限下述委托。其他任务重新确定内容、语言和页数。
+本节为此前足球PPT任务的专用条件，不无条件推广到所有未来任务。
+足球.pptx是唯一演讲内容权威。
+“世界杯：.pptx”是可扩展的视觉模板。
+严禁增删德语演讲原稿内容。
+根据页面语义灵活使用：
+全幅赛事照片+Native文字
+半幅人物照片
+档案证据图
+正式Fabric背景
+适用Apple卡片
+高级Typography
+空间Hero
+S12正式Fabric、S13混合Sans/Serif及比分/数字/引语分化、S15空间Hero/Identity Transition、Apple Card均须有真实页级映射。
+不得继续出现大量米白普通卡片、小图片、无意义空白。
+内容密集时利用清晰分区和讲述节奏，不为炫技删除数字。
+原稿事实即使存在外部争议，也按用户指定原稿内容制作，不擅自改动；图片来源不能伪称。
+对当前实际页数建立N页、N−1边界的完整验收。
+真实PowerPoint布局优先于缩略示意图。
+【30｜长期两级执行模式】
+MODE PRODUCTION：
+普通日常制作任务。
+识别用户指定作品和技能。
+对指定源及相关Curated深读。
+调用已验证的实际模块。
+完成真实PPTX和全部相关验收。
+不为普通改标题任务重读整个中央工程或所有视频。
+MODE FULL-SOURCE / AUDIT：
+用户明确要求全面读取、能力升级、协议重构或版本审计时启用。
+全面盘点授权根目录中现行正式Manifest和文件。
+记录全文阅读、结构解析、源码审查和媒体采样的真实区别。
+完成来源覆盖差异和条款映射。
+验证实际能力与正式路由。
+不能虚报语义全读。
+两个模式的交付质量门槛相同，区别只是源调查范围。
+未来增加的文件、技能、专项和引擎必须自动发现，并按当前生产资格与真实验收结果路由。
+【31｜最终七问】
+最终执行日志必须回答：
+1. 内容是否完整，是否被模板、图片或参考作品擅自篡改？
+2. 指定S12、S13、S15、Apple等机制究竟出现在哪些页面、哪些对象和哪些真实放映画面中？
+3. 当前字体是否真正按目标系统显示、可读、许可闭合？
+4. 首页与全部N−1转场是否真的动起来，是否与页内动画有层级、且不机械重复？
+5. 所有重要媒体、材质是否来自正式合格生产资产，而不是旧次品？
+6. 最终PPTX是否真实可编辑、实际放映稳定、没有未授权替代？
+7. 当前宣称的PASS对应哪一个最终文件Hash、哪一次真实验收？
+任何问题回答不上来，不能结束或声称全部完成。
+【32｜最终执行指令】
+现在回到本协议前面的用户主任务。
+从真实Checkpoint接回。
+先做最小范围事实恢复，解析当前正式来源和安装能力。
+建立每页、每边界实现矩阵。
+然后立即制作或修改实际PPTX。
+逐页完成：
+图片构图优化
+正式Fabric
+S13 Typography
+Apple精密布局
+高级3D/Spatial Hero
+首页对象动画
+页内逐层展示
+全部跨页Motion Handoff
+在真实PowerPoint中逐项播放、检查并修复。
+保持内容完整性和可编辑性。
+关闭全部与用户硬性要求相关的真实缺陷，交付可使用的最终文件。
+允许客观BLOCKED或PARTIAL，但绝不能以它们掩饰尚未实施的工作。
+禁止把这份尾部再次当成“只需写一份新协议”即可交差。
+实际PPT产品、实际视觉质量、实际动态运行与可复现验收证据，才是最终目标。
+〔历史版界〕END OF STRICT EXECUTION TAIL V2.0
+〔历史版界〕V2.1 MAJOR EXPANSION
+APPEND-ONLY ADDENDUM • 2026-12-02
+UNIVERSAL PPT PRODUCTION
+〔历史版界〕STRICT EXECUTION & CINEMATIC VISUAL-MOTION QUALITY TAIL V2.1
+在用户本轮任务之后粘贴本文件全文。00—32 章保有原效力。33—61 章规定逐页选型、跨页运动及源头到成品的验证方法。
+【33｜将专业能力落实到适合的页面】
+先圈出用户明确指定的技术、引用作品、固定模板、讲述范围和可编辑要求。为每一项硬性要求绑定目标页、对象、验收人或可核验的证据。模板中的标志、字体、母版占位符和数据口径受保护。
+按第06、07、08、09、12、15、20、28、32章评估 Fabric、S13 Typography、Apple Card、S15 空间、光场与 Morph。适用性填写「必用 / 选用 / 跳过及理由」。普通学术证据页可以用整幅档案照与原生引文，表格可用单色底，空间交接可以继承 S15 的遮挡提交点而保留委托方的原色。第20章的欠转移由内容和视觉证据判定；缺少某一项可选装饰不能单独触发返工。
+一个对象的一项属性只交给一个写入者。让主构建器保管文件，让专项负责它能验证的排版、渲染、媒体或时间线。每项选用能力都必须找到实例化对象、参数、输出和复验方法。
+【34｜整套艺术指导合同】
+先回答「观众看完要理解什么、在哪里看、由谁何时讲到」。从原稿取出章节转折、论据、引用、可用照片和重要数值。给开场、展开、论证、高潮、交接和收尾标注情绪、信息密度与稳定阅读时长。
+建立 PRESENTATION_ART_DIRECTION_CONTRACT。用一页纸写出视觉身份、背景家族、色彩关系、文字角色、主摄影方向、材料、光位、构图语法、动词、转场和强弱曲线。写出贯穿全稿的两三个可识别关系，例如左侧来光、稳定的标题基线、共享摄影焦点。选一张密集正文和一条最难交接先验证。
+数据密集时优先刻度与数据标签；历史证据以原始构图和题注为主；固定学校模板沿用占位符。按这一合同先排全稿缩略图，再检视单页实际尺寸。若多页靠相同卡片填满画面，回到叙事与版面分工重新安排。
+【35｜逐页背景选型与相邻关系】
+本版执行  /  分镜只产生备选。以第 65 章实际可见家族统计和第 71 章最终验收为准。
+SLIDE_BACKGROUND_SELECTION_MATRIX 每行包含 Slide ID、内容角色、情绪、原图可用性、候选、选定家族、选择依据、源资产与注册项、色彩、来光、前景对比、环境运动、与前后页的联系、实现与 QA。记录结构可与原第06章矩阵合并。
+可选家族包括真实织物、全幅摄影、大面积或跨栏摄影、环境光场、前中远景摄影、三维材质或 Shader、编辑式极简、用户模板及后续经过注册的能力。先看素材能否独立承担论证，再定标题占位。全幅可以将叙事现场带入画面；半幅适合保留证据与对读；背景动态应让出正文稳定区。
+无可用授权的高清摄影，先找同一对象的合格原图。找不到则保留可核实的构图、原生内容和来源限制。指定的正式布料缺失时执行第37章的阻断处理，不以外观相似素材替代。
+【36｜整稿背景多样性】
+本版执行  /  旧版评估不能豁免新版实际采用。依次核验相邻连续、纯色隔离、总数、正文采用与独立复审。
+自由设计且通常八页以上，在分镜中至少评估三种实质不同的背景家族。比较评估结果和实际使用结果，允许固定模板、同一事件连续镜头、对照实验或共享对象连续段复用一种。写明共用身份、起止页与重复服务的内容。
+按页查看背景家族、色型、摄影主体尺度、明暗节奏、文字重心和视觉主角。连续页仅镜像、改色、平移或缩放而缺少叙事原因时，标记 BACKGROUND_MONOTONY_DETECTED 或 TEMPLATE_REPETITION_DETECTED。高价值现场照片总被压缩到边角，标记 PHOTOGRAPHIC_OPPORTUNITY_MISSED。可用光场与章节语义匹配而未评估时记录原因。
+用第56章的预检和全稿联系表定位问题，回到全稿家族分布调换构图或材质，重看所有受到改变的相邻页。重复和静止都可以成立，需要事实支持。
+【37｜S12 Fabric 权威、变体及验收】
+从 ${A}\作品萃取库\S12 Worlds 2022视觉体系\manifest.json 读取 fabric_production.registry.path、sha256 和 entry，相对作品实际根解析。通过 ${P}\.agents\skills\ppt-workbench\scripts\fabric_selection.py 的当前帮助选择。保存 FABRIC_SELECTION_RECEIPT，逐个比较母图与嵌入文件的 SHA256、原生尺寸、材质等级和限制。
+2026-12-02 快照为 fabric-routing-20261114.1。合同有 12 个静态资产 ID 和 9 个粒子叠层预设。普通 black、white、blue 优先 MaterialEngineering12 的 3840×2160 approved-base 原图。要求明确氛围、复合色或独立粒子时选择 Global14 合同内的精确 ID。静态 ID 数量包含不同来源和用途，同名色不要合并为一。
+本合同的九个 Global14 静态候选为 atmosphere-black、atmosphere-white、atmosphere-blue 及 black-gold、gold-red、blue-white-gold、blue-gold、white-azure、blue-white，粒子选择另核对 overlay ID。蓝金、蓝白与蓝白金在缩略尺度相近，把三个候选放进目标页比读，再以实际色温和亮度判断。
+色彩由内容、邻页、文字对比和摄影色温决定。比较黑金的局部亮脊、白布的凹部灰影和蓝布的经纬。放大检查纹理、侧光、遮蔽与裁剪。Global14 的部分材质保真为 PARTIAL；技术选择完整不能提升其源等级。新配色保留参数、输入和对照图，重新审查后获得本任务资格。
+STATIC_FABRIC、PARTICLE_OVERLAY、真实布形变和静态前景 Hybrid 分账。需求若含真实形变，核验当前合同与逐时刻的几何或法线变化。现有已批准静图及叠层不能满足该要求。排除 640×360/30fps、Advanced16/temp/native-capture 和来源不明图，即使它们已被重命名或放大。
+【38｜摄影来源、有效像素与图像处理】
+使用 ${P}\.agents\skills\reference-image-research\SKILL.md。优先用户原片和有可核实说明的原始摄影。登记对象、事件、地点、时间、作者、标题、原网址、授权、原始像素和文件摘要；把署名与裁切修改说明放在作品要求的位置。无法确认人物、赛事或史料身份时换用可确认的来源。
+按最终展示框计算有效采样。例如原图 7360×4912，先求目标宽高比需要保留的裁切矩形，再比较剩余像素与目标输出尺寸。记录图像方向、压缩块、噪点、焦平面、曝光及主体边界。优先高分辨率原片，必要时做保守去噪、去块、局部对比和锐化，保留原片、参数和实际效果。证据图严禁生成面部、文字、器件或历史细节。
+为人物、事件、产品和环境考虑全幅、半幅、现场特写、对照或资料图版。对真实原图的色调调整记录 IMAGE COLOR GRADING。只有重新计算光源、表面与几何响应时才登记材质重照明。
+【39｜摄影主体、遮罩和原生文字】
+确定眼睛、人物动作、物体边缘或事件的视觉锚点。锁定主体安全框，先看无字版，再在自然负空间放置标题、正文与原生数字。褶面、云烟和建筑边缘都可建立阅读轴。保持固有比例，避免剪下脸、关键器件或史料题识。
+制作低密度局部 scrim 或羽化遮罩，核对遮罩覆盖区域、过渡宽度与图层顺序。分别取文字区域的最亮和最暗样本，再检查笔画边缘与照片主体。活动底图要看进入、每段稳定阅读与循环之间的最差帧。局部加深、挪动文字、换裁切之后重新导出相同坐标，保留对照。
+【40｜S13 电影级环境光场】
+本版执行  /  依照本版照明接口决定是否需要时间维度。封面与正文分别验暗位、前景融合和真实显示。
+真实入口为 S13 根 manifest、17_专项动态背景系统_DynamicBackground 下的 DynamicBackground.md、parameters.json、Prompt.md、ADJUSTMENT_RECORD.md、VALIDATION.json，以及 06_可调用Skills\s13-typography-language\assets\runtime\embers.mjs。源参考 ${A}\素材\S13 的动态背景A、B。桌面《光场分析.docx》规定黑暗负空间、侧向来光、介质散射、缓慢演化和独立余烬。
+A（1060×664）和 B（1048×672）都是 30fps 参考；先辨认录屏 UI 与有效画面。A 中火星强、方向清晰；B 中较宽的照明从一侧消融进暗部。选择对应的时间区段，保存持续观察和关键时刻，分列 OBSERVED、INFERRED、CENTRAL RECONSTRUCTION、TARGET VERIFIED。虚拟光源是构图假设，原作物理解算器未有证据时记 UNKNOWN。
+从深暗基底开始，主光在左上或画外，柔宽方向场照亮稀薄介质，次光仅用于暗部层次；叠低频烟密度、遮挡、深度衰减、独立粒子与受控高光。上置原生正文。对比负空间占比、方向、覆盖、衰减和随时间的局部变化。只出现圆形光晕、直线渐变、无层次红烟或硬边光锥应返工。
+【41｜跨色域的照明参数】
+先定黑位、主光位置和方向、场宽、强度与衰减，再定介质尺度、散射、时间速度、局部相位、曝光、亮部滚降、粒子及循环时长。参数必须映射到选定引擎的真实字段。EmberField 的 seed、smoke、count、speed、color、shutter 和 aperture 有实际入口；灯位与场宽在目标侧合成函数中控制，记录哪一层负责。
+红光和暖金光已有样片路线。琥珀适合暖主光；青蓝、紫和冷白候选分别检视暗部色偏、深蓝投影下的可读性、银白高光剪裁。每个新色型要在相同空间与暗位重新调节强度、曝光和必要补光，输出动态样张后单独评级。复制颜色值只算候选参数。${P}\_infrastructure\smoke-tests\cinematic-v21-20261202\render_light.mjs 保留源绑定与两种已实现输出。
+需要跨色选择时，可在 ${P}\_infrastructure\audit\cinematic-v21-20261202\lighting 运行 node evaluate_palette.mjs。它按当前源哈希调用 smokeFrame，提供红、金、琥珀、蓝、青、紫、银白、金银、蓝金九组主补光的线性贡献，在三个时刻输出 27 个画面与共享区域测量。先查看 CHROMATIC_FIELD_PROBES.jpg 和 JSON，再决定是否制作相应成片。九组试色只有红、暖金另有独立的本机 60fps 演示验收。
+【42｜多色连续场与材质融合】
+先按同一空间坐标计算暖主光、冷补光与遮蔽。令两路贡献共享至少一段材质或介质，按空间衰减与密度调整权重，再控制曝光、色域与高光。保存主光单开、补光单开、双光合成三种对照；在交叠区、暗部与亮脊分别采样，并观察成片有无人工色块边界。
+渲染器支持时采用线性光累加后映射显示色。当前样片使用采样烟密度与连续方向遮罩的屏幕空间合成；示例代码在显示通道上写入暖光与冷补光，不能据此签发物理 PBR、HDR 或线性光色彩管理资质。真实织物重照明需同时提交几何、材质、法线、光照配置和重新渲染结果。
+【43｜动态光场、时间相位与独立粒子】
+本版执行  /  将纯光场和粒子分开播放，检查变化源。背景视频进入最终 PPTX 后再检查讲者触发与跳转。
+让强度与照亮范围分别呼吸，内部明暗用低频场慢变，保留不同位置的相位差。检查光照重心在合理区间漂移，保持方向稳定。目标侧 EmberField 复用 8 Hz 烟密度采样并在输出时插值；粒子用固定 seed 独立求值。记录源场频率、输出采样率、真实帧差及循环首尾。
+粒子在前中远景有不同尺寸、亮度、速度、焦外与拖尾；整体有流向，局部有扰动。比较开/关粒子和开/关介质的帧序列，确保仅有粒子时不能冒充完整环境光场。课堂数据页可选 NO_PARTICLES。若阅读时闪烁、颗粒均匀、整层同步明灭，减粒子或调整局部相位后复验。
+【44｜多背景共用空间】
+一页只给一个对象最高视觉权重。给摄影、织物、光场、3D、文字和卡片标明主角、前中远层及各自保管的属性。摄影与光场先对齐来光；织物与金色次光保留纤维和褶面；人物与布面分层先审轮廓；3D 主体核对投影方向与遮挡。用遮罩保护照片的事实信息。
+原生文字独立覆盖，动态图层不能吞掉讲述对象。切换时让摄影主体、面板或共同光位成为下一页的锚点。若需要多套引擎，统一时钟和提交点；删除没有信息或空间职责的效果。
+【45｜镜头构图与视觉节奏】
+给场景确定视点、主角尺度、光位、最清晰边缘及阅读轴。开场先让观众认出主题；正文将概念对照或证据放在清楚的视觉层；转折利用主体、材质或照明的改变；结尾留出稳定的完成画面。主标题、引文、数字、图注与来源承担不同任务。
+以 S13 的衬线/无衬线对位、行级紧凑和字组重组组织大标题。中文用 hanzi-premium-typography 与中央 CJKT 查实际字形、禁则、语义断行、东亚与西文字体；德语核查长词、变音和 ß。编辑状态、演示图与 PDF 字体流分别核验。字体不能合法嵌入时使用获准的可用字体并重新排版。
+【46｜空间 Hero 与真实三维】
+先标出前景遮挡、中景主体、远景、镜头焦点、透视和方向光。相机推进时各层位移与尺度随深度变化；主体开始、遮挡峰值与稳定态都应能对回原构图。
+原生模型从 morph-ppt-3d 入口核验 GLB、内嵌材质、对象关系、目标 PowerPoint 版本与实播中间态。摄影分层与透视移动标注 2.5D；重材质或复杂相机可交给中央动画生产中心渲染单独组件，前景文字保持可编辑。单张照片放大只能登记摄影镜头，不获得原生 3D 资格。模型无法载入时保留用户指定等级，选择获准适配或报告阻断。
+本轮独立两页夹具验证了合成 GLB 在 PowerPoint 16.0 build 20625 的原生模型类型、同字节嵌入、Y 轴 0→50°、对象位移与缩放，实际取得 10 个中间位置。见风险与证据分列的 NATIVE_3D_CURRENT_RUNTIME.json（本轮审计的 skills 目录）。正式 Hero 仍要对其实际模型、材质、灯光、透视和讲述目的单独验收。
+光学 Hero 可看 ${P}\_infrastructure\smoke-tests\cinematic-v21-20261202\native-3d\optical-hero\OPTICAL_HERO_V21.pptx。原创镜筒、刻纹及九片光圈由 50 个网格、13 种金属/粗糙度材质构成。两页以同一 GLB 从斜前总览过渡到正面细部，实放取得 10 个中间位置，说明文字与三维模型分别可选。宿主照明、模型刚体运动与真实折射、叶片开合各有独立资格。
+【47｜跨页转场导演】
+对 N 页建立 N−1 条 TRANSITION_HANDOFF_CONTRACT，另登记用户指定的非线性跳转。每条写出 Outgoing、保留对象、视觉锚、镜头、空间位置、遮挡进度、Commit Point、Incoming、稳定终态和讲者触发。比较相邻两页末态/初态后再选机制。
+以一张照片由小景别转全幅为例，共享名称唯一、两端裁切对准同一人物；文字让位后可在照片稳定时揭示引文。若靠遮挡换素材，前层完全覆盖被换对象后再提交。软件转场名称、从左改右或调长时间都不能单独证明构图继承。
+检查 ${A}\integration\visual-motion-production\MOTION_EVENT_CATALOG.json、TRANSITION_EVENT_CATALOG.json 及当前作品的 MotionBehaviour、SloganMotionBehaviour、AdvancedMotion 与跨媒体适配。保留事件关联的原片时间窗、实现及源等级。没有目标 PowerPoint 实播的选择，保持候选。
+从中央能力图选择有原始证据的特定关系。S12 的文字窗口与材质共享时钟；S13 的字组在固定窗口内接力；S15 的巨字锁定后把信息条让给主体；Tendril 的输入、目标、显示状态需要分开；The Line 保留外框而切换激活面板；南孚的年份或产品锚横跨章节；MSI 在完整遮挡后提交新场景；Apple 的媒体、容器和阅读段有不同的空间边界。源实现、输入和 QA 路径可在 ${P}\_infrastructure\audit\cinematic-v21-20261202\central\case-chapter-interfaces.json 核实。回到所选作品当前原包复核，再迁移到该页。
+【48｜Motion Grammar 的选择与落地】
+同一地点、主体或轮廓可作 Match Cut；共享的原生对象可作 Shared-element Morph；保留字组的窗口与基线可作 Typography Relay；前景遮挡可作 Layered Occlusion 或 Material Wipe。每次给出前页留给后页的具体对象或轮廓，以及何时更换内容。
+相机推进、视差交接、Depth Reveal 需要可解释的深度和视点；Image-to-Hero 需要同一照片或主体的源与裁切；Apple 组件扩展与 Spatial Panel Handoff 需要可编辑组件、边界几何和两端身份。Data Focus 继承真实数值或图表锚，Atmospheric Light Handoff 保持照明方向及可见负空间。Controlled Dissolve 适用于同视点连续对读，检查双层文字重影及阅读时机。
+对每个候选分列理论、源码、重建、生产许可、PPT 适配、目标实播。一般自由动态设计八页以上，先评估至少三类独立机制。相邻关系支持时允许重用。对比仅改变速度或方向的伪多样性，复查锚点、轨迹、遮挡与下一页内容角色。
+【49｜全稿运动强弱与时间预算】
+DECK_MOTION_ARC 从首屏建立身份，进入稳定阅读，经论证、章节转折到高点和结尾。为每一段标出主运动、辅助运动、环境运动、静止、演讲者点击与可打断性。主运动结束后必须有可完整读完当前信息的稳定态；演讲者决定何时换页。
+把 Anticipate、加速、峰值、减速、Settle、Hold、Exit、Handoff 落在对象和时间轴上。数据页允许更长稳定段。所有页具有同等强度，或高潮一过环境层仍抢视线时，降低辅助运动，调整邻页的启动和收尾，并按正常速度重看整段。
+【50｜首页、页内与跨页共用状态机】
+SLIDE_MOTION_STATE_MACHINE 逐页绑定 INITIAL → ENTRY → REVEAL → EMPHASIS → HOLD → EXIT → HANDOFF，可因内容合并状态，须保留稳定读态。检查首页对象在首次进入就运行，逐页检查真实 MainSequence 与读回的触发类型；单独核对第一页到第二页的边界。剩余页面允许经解释的静态读页，不凭空实例化无意义动画。
+明确原生对象、媒体和用户点击各自的时钟。并行 With Previous 的尾端取组内最晚结束时间。媒体自动循环时保持 AdvanceOnTime 关闭，退出、后退、快速点击并重新进入。新对象提前覆盖旧标题、循环闪黑或页内动画抢夺边界时，先改写时间线或图层，再复测前后两页。
+【51｜演讲稿—幻灯片—触发器映射】
+若用户提供演讲稿，保留全文及分工，按原稿顺序给段落和句子编址。SCRIPT_TO_SLIDE_TO_TRIGGER_MAP 每行写讲者、原文段落与起末句、Slide ID、可见字句或图表、点击前后状态、开讲提示、换页时刻和交接人。备注里留下真实操作提示。通过脚本逐句对齐及真实演练核实。
+尽量让交接落在页面边界。若页数固定且必须同页，使用同页两个明确点击态，实播核对前一人收尾和后一人开头。背景视频启动不得消耗这次交接点击。未提供讲稿时，可按用户授权写讲述提示并注明来源；样片示范中的两位讲者不能作为未来项目的固定分工。
+【52｜PPT Master 与其他写入管线】
+在 ${P}\.agents\skills 解析当前主构建器。SVG 重建、精排或往返选 ppt-master；小范围原生编辑、素材或组件可选 officecli-pptx；有品牌 token 与 deck spec 可选 build-deck。每个 PPTX 只确定一个主写入路由。交接给后处理时冻结上一阶段输入、记录哈希，在副本上写入并独立读回。
+PPT Master 本机以 6.1.0 元数据基座配合 v6.9.0 原生 writer/inverse 回移和本地修复。2026-12-02 核查官方稳定发布为 v6.10.1；未来重新核对 https://github.com/hugohe3/ppt-master/releases/latest 与本地模块，不按版本号自动覆盖安装。真实入口以 SKILL.md、references/animations.md、scripts/docs/pptx-animations.md 和当前脚本 --help 为准。
+在 animations.json 中对 SVG stem 和根级 group ID 逐个绑定 effect/trigger/duration/delay；打开首屏动画，检查实际写入对象、平行节拍和稳定尾端。保留动画的往返使用 strict 并隔离 animation/transition-not-reconstructed；拒用历史 27 个损坏 Morph 样本。PPT Master 无法直接生成的 Shader 或布料另走目标侧 Hybrid，编辑等级逐对象交付。
+当前本机 PPT Master 将行首的字面量 #1 当作 Markdown 处理，可能从讲稿中丢失井号。读回每页备注与权威原文逐段比较。只出现这种可证明的前缀差异时，可用 ${P}\_infrastructure\audit\cinematic-v21-20261202\skills\preserve_hash_notes.py 在新文件中狭义修复；其他文字差异阻断输出。再核验 notesSlide 改动、其余部件摘要和目标文件放映。
+【53｜从专业 Skill 到可见成果】
+先运行 ${P}\.agents\skills\ppt-workbench\scripts\route.py --brief "任务内容与目标"，结合真实技能目录和 SKILL_REGISTRY。按实际文案决定叙事、素材、艺术指导、文字、组件、动效、工程与 QA 职责，每个选中项登记入口、输入、参数、输出页/对象和证据。指导型以最终尺寸、对齐关系、曲线或被修复的缺陷验收，执行型以真实调用和读回结果验收。
+narrative 与 presentation-craft 分配讲述角色；reference-image-research 找图；hanzi-premium-typography 建立中外文字角色；apple-card-pptx 按单位与间距实现原生卡片，apple-bento-grid 的 HTML 用于构图参考；animate 与 animation-vocabulary 选择运动动词，review-animations、slop-check 与 pptx-qa 在正常空间和时间尺度独立审查。
+一个例子是先由摄影选择确定可裁切主体，再由文字设计给负空间设基线，由主构建器写照片与原生字，Morph 适配器单独接管匹配对象，实播回验焦点、裁边和读态。固定模板无需实例化卡片。现有入口缺失依赖时只选其可证实角色，不运行未知 launcher。
+整稿责任编排用 ${P}\_infrastructure\audit\cinematic-v21-20261202\skills\orchestrate_cinematic.py 与同目录 ORCHESTRATION_EXAMPLE.json。它读取讲者、页、边界和职责，输出唯一写入路线。交付前的包检查另用样片目录下 CINEMATIC_REVIEW_PLAN.json；这两份示例处于不同阶段。
+【54｜中央动画生产与专项适配】
+从 ${A}\动画与视频生产中心 的统一 Registry、公共调用、已验证 Demo、质量验收和隔离候选定位。${A}\integration\visual-motion-production 下查 SOURCE_ADAPTER_MANIFEST.json、TOOLCHAIN_CAPABILITY_REGISTRY.json、CROSS_MEDIA_ADAPTER_MAP.md、RENDER_PROVENANCE.json 与 KNOWN_LIMITATIONS.md，再打开实际实现。
+需要交互或可编辑文字采用 Native；共享对象运动采用可验证 Morph；原生模型走经验证的 PPT 3D；Canvas/WebGL/Shader、Remotion、Blender 或后期合成输出确定帧序列和 Hybrid 媒体。OpenFilm 或桌面软件只有在安装、许可、输入、输出及本次调用闭合后才记执行。网页驱动的交互仅作参考时，重写为讲者点击或独立媒体时钟。
+中央只读。记录依赖与版本、源模块摘要、适配器所在目标目录、渲染脚本与合成精度，建立可重现的 poster 和静态降级。保持原生标题、数据和操作入口的编辑性。
+【55｜60fps 媒体与真实放映】
+目标为有效 1080p 或任务需要的画幅，常规预渲染 60fps。9:16、4:3 等需按目标重排光源、保护区和摄影裁切。在素材账本分开记录参考源帧率、编解码帧率、采集帧率与屏幕呈现能力。原生 PowerPoint 效果不填视频帧率。
+用 ffprobe 读逐帧 PTS、帧数、分辨率、时长、色域与编码；比较开头、结尾、循环边界、重复帧及掉黑。暗场的低亮度不能自动当成空黑帧。在 PPTX 内校验媒体字节、poster、嵌入关系、Native 前景、自动播放、循环、退出和重入；检查上一页末态、组件首帧、中间态、组件尾帧和后页稳定态。
+通过真实 PowerPoint SlideShow 正常播放并留取关键过渡与稳定态。屏幕采样未达到显示器刷新频率时只说明实见的运动和异常，物理 60fps/逐帧无丢帧单独测量与评级。WPS 和跨机字体在相应宿主另验。
+【56｜工程预检与电影级视觉质量门禁】
+对象级计划和实包一起交给 ${P}\.agents\skills\ppt-workbench\scripts\cinematic_review.py。用 --help 确认参数。计划列 slide、purpose、family、reason、assets 及各边界 to、family、native、anchors；每个受保护素材绑定对象名与已批准源哈希。光场启用 lighting 并提供 ffmpeg 路径。按自然语言解释误报，保留失败案例与实际证据。
+预检读取 PPTX 的演示顺序、关系、对象、几何与嵌入媒体，可发现计划漏页、边界缺失、源字节不符、重复机制和简单平面光场。视觉审查另查摄影构图和有效像素、最差帧文字对比、黑暗负空间、自然衰减、综合色光、独立粒子、空间深度、字体角色、材质权威、整稿家族与运动强弱。
+把反例送过同一检查入口。只要源码、PPTX 或素材发生变化，旧验收的哈希即失配。修实际对象或输出，重做受影响的页、边界与整稿观感。
+【57｜独立整稿与正常速度审查】
+先屏蔽制作日志，独立播放首页、全套 N 页及 N−1 边界。逐页识别主角和阅读顺序；连看全稿判断节奏和重复。再回看开场中间态、遮挡提交点、共享对象路径、光场循环、3D 透视、文字稳定、退回重入和讲者换手。对照片和布料对照源图，对光场对照原片、中央重建与目标。
+记录 page/edge、时刻、表现、修复及复测。必须阻断普通渐变冒充照明、图片缩放冒充 3D、圆角冒充完整组件系统、简单平移冒充镜头设计、没有源绑定的材质、静态图冒充实播、检查旧文件冒充验收新版。没有证据的主观或兼容结论明确保留状态。
+【58｜新增失败案例回归】
+第28章 REGRESSION-01—22 原编号、原含义及原验收继续执行。以下记录直接用于项目 QA。每条依次给出检查目标、失败判据、修复和复验。
+REGRESSION-23　查整稿背景选择。多页全用 Fabric 且无模板或连续段依据时，重排叙事段并替换适合摄影、数据或光场的页；对比新联系表和相邻边界。
+REGRESSION-24　查已批准的布面变体与所选资产哈希。所有色型机械相同且与内容色温冲突时，回到根注册重选；放大比较亮脊、纹理和正文对比。
+REGRESSION-25　查摄影机会和最终裁切。足够清晰的现场主体被压进角落且无信息理由时，试做全幅或跨栏版本；用全屏比较主体辨识度与文字安全区。
+REGRESSION-26　查原图和有效展示像素。将缩略图拉伸或插值就标高清时，更换正规原片、缩小展示范围或回退有损增强；重算裁切像素并看最终屏幕。
+REGRESSION-27　查正文笔画下的最亮与最暗区域。稳定阅读阶段文字与纹理相融时，改局部遮罩、位置或裁切；重看最差帧及投影尺寸。
+REGRESSION-28　查解码后的空间亮度和时间变化。单一线性/径向渐变被标 S13 环境光场时，恢复侧光、介质与低频非均匀变化；比较源 A/B、重建和目标。
+REGRESSION-29　查色光交叠区。双色由独立色块拼合、交界不受同一材质或介质影响时，在共用空间重算贡献和衰减；检查单灯与双灯输出。
+REGRESSION-30　查主光方向和空间负区域。强度均匀、光锥有硬边或暗部漂灰时，调整画外位置、密度与曝光；同时查看亮度分布和实播画面。
+REGRESSION-31　查至少两个空间区的亮度轨迹。各区仅作同步、同幅透明度循环时，用局部相位与密度场重算；看覆盖范围、内部漂移和循环接点。
+REGRESSION-32　查介质与粒子分别开关。关掉粒子只剩黑底或普通星空时，重建宽幅有方向的低频照明；复验独立颗粒速度、距离与阅读稳定区。
+REGRESSION-33　查所选专业角色与主构建器。可用摄影、文字或动作源被忽略，导致成品偏离任务时，补专项交接；用最终页和真实对象复核，保留唯一写入管线。
+REGRESSION-34　查被列为执行的 Skill。只在报告出现、无调用或可见对象时，撤销错误资格或实际接入；在最终 PPTX 读回并检查。
+REGRESSION-35　查每条宣称实施的电影式边界。只有故事板、PPT 中无匹配关系或运行中无中间态时，补端点、时间线或媒体；重看正常播放和中间态。
+REGRESSION-36　查边界的语义机制。同一种平移只改方向、时长而无锚点与叙事理由时，重做空间、文字、摄影或组件交接；逐边核对。
+REGRESSION-37　查全稿艺术指导与 DECK_MOTION_ARC。每段焦点和运动强度都一样或无人能解释转折时，重分开场、论证、高潮与收束；整稿按讲述速度再放。
+REGRESSION-38　查全稿视觉分布。单页精致但整稿重复一副海报、卡片或版心时，在保留共同字体和身份的前提下重新分配页面角色；用静态联系表和全稿连播验收。
+REGRESSION-39　查背景、页内触发与跨页时钟。媒体抢点击、未读完就下一页、进退残留或循环闪黑时，修正 PlayOnEntry、AdvanceOnTime、层级或 poster；慢速点、快速点、后退再入各测一次。
+REGRESSION-40　查每位讲者的原段落、页面、点击态和交接提示。讲者已经换人而屏上仍显示上一位的内容时，重配页边或明确同页分步；按原稿逐句实际演练。
+REGRESSION-41　查本轮临时文件清单。交付后仍有已失去引用的重复帧或重渲染副本时，按第59章审核后清理；复核正式成品和恢复证据仍可打开。
+REGRESSION-42　查拟删路径、进程所有者和正式依赖。出现越界、联接、被引用、共享或归属不明时，立即停止该项删除；复核保护基线、源哈希及正式入口。
+REGRESSION-43　查带 #1、#tag 等字面前缀的原稿和 notesSlide。井号丢失时仅对可证差异运行第52章狭义修复，在副本中逐段回读，并确认其他 ZIP 部件字节相同。
+本轮扩充的四类反例必须可重现。故意注入无理由的单一背景、实际编码的平面渐变、重复的交接机制、与源合同不符的素材，各自得到对应失败。自动检查的通过只对应它实际比较过的对象。
+【59｜临时资源生命周期与恢复】
+在当前项目单独目录记录 OWNER、PURPOSE、PATH、CREATED、TYPE、KEEP/DELETE。源库、字体、原件、成稿、可再生工程、必要样片、正式 QA 与 Checkpoint 列入保留。把可重复生成的解码帧、废弃预览和未引用临时媒体放在受控缓存目录。
+完成 QA 后先列出具体候选及字节数，解析绝对路径并检查各级目录的 junction/reparse 属性，排除越界、仍被引用或占用的文件。只清自己的文件和进程；不得清空共享 Temp、AppData、缓存根、模型和依赖。记录实际释放磁盘字节数、进程结束情况与保留理由。中断时保留恢复所需状态。
+【60｜未来能力发现与生产资格】
+普通制作只在相应路由及授权范围内增量发现。明确指定作品时先读根 manifest，然后按规定深读包、外置指导与专业章节；明确全面审计才扩大正式源范围。动态发现当前新增、重命名、升级的模块并比较版本、真实路径、许可证、API、依赖和 SHA256。
+为候选记录 trigger/source/input/output/native-or-hybrid/QA/limits。以隔离小样验证输入、状态、媒体或对象、正常放映和失败回退。审查成功后更新目标工作台注册和回滚点。历史报告用于定位；对变化的源或宿主重新实测。逐区分发现、结构解析、源码审查、完成语义理解、源执行、目标适配和实播。
+【61｜统一执行与验收签字】
+回到前面的用户主任务。恢复原稿和模板，建立内容与讲者映射，决定整稿身份、候选背景和运动强弱，分配一条主写入管线与必要专项。尽快做出可编辑成品。按页和边界实施源、背景、文字、照片、材质、光场与对象时间线。输出后再核对受保护内容、正常阅读态、来源身份和操作顺序。
+分别签发内容、编辑性、静态画面、原生与 Hybrid 实播、来源保真、演讲分工、性能与兼容资格。至少列出目标文件 SHA256、具体页/边界、播放软件版本、证据和未决事项。硬性要求失败则修复再验；仍受实际限制时保留已完成成果、精确阻断及恢复入口。
+日常只需本文件的完整正文。技术样例、审读账本和 QA 用于核实与重现；无需在用户主任务后另行拼接。
+〔历史版界〕END OF STRICT EXECUTION & CINEMATIC VISUAL-MOTION QUALITY TAIL V2.1
+〔历史版界〕V2.2 BACKGROUND SYSTEM MAJOR PATCH
+APPEND-ONLY ADDENDUM • 2026-12-10
+UNIVERSAL PPT PRODUCTION
+〔历史版界〕STRICT EXECUTION & CINEMATIC VISUAL-MOTION QUALITY TAIL V2.2
+BACKGROUND DIVERSITY / S12 FABRIC / S13 LIGHT FIELD / S15 SPATIAL / PHOTOGRAPHY
+【62｜补丁效力、范围与优先级】
+本次仅强化 Background Design、Background Dynamics、背景选型、背景资产调用、前景与背景融合、相邻页面背景节奏及其验收。V2.1 的 00—61 章与 REGRESSION-01—43 原文完整保留；内容保护、字体、Apple Card、3D、动画、工程、模型、版权、讲者映射、交付与清理等其他规范均不删改。
+本补丁对第 06、07、08、09（光场部分）、12（空间背景部分）、18、20、21、24、32、33—46、56—58、60—61 章中的背景相关要求具有进一步限定效力。凡旧条款允许选择纯色、仅要求评估候选、允许重复背景或把光场仅作为可选装饰的表述，在自由设计任务中必须同时满足本补丁的硬门禁。评估不等于使用；阅读不等于实施；单页美观不等于全稿背景合格。
+用户本轮明确规定固定模板、纯色底板或特定背景时，以该具体任务的明确约束优先，并准确记录其适用页；不将这一例外扩大到其余页面。普通学术、商务或表格页不构成自动豁免。平台能力、许可与真实运行边界仍按第 00 章执行。本版统一执行第 00—73 章。以第 62—73 章约束背景实际采用，不再叠加旧版。
+【63｜从填充色到场景设计：背景不是普通底板】
+默认禁止将米白、奶油白、浅灰绿、深绿、藏蓝等普通单色填充作为整稿的主要设计语言。纯色不是错误本身；错误是把普通色板加文字、分隔线或重复卡片当作成熟视觉体系的实际复用。禁止通过改换颜色、叠浅色矩形、增加细线、换圆角、贴少量颗粒或极弱几乎不可见纹理掩盖这一问题。
+每页首先判断内容角色、主视觉、摄影机会、阅读密度、情绪、空间与邻页关系。再选择可承担这些职责的真实背景机制，而不是先使用默认模板后寻找装饰。背景层须为内容提供材质、现场、照明、纵深、空间组织或有明确理由的阅读停顿。具备合格中央资产时，应优先比较实际效果与普通纯色方案，而不是因实现方便而选后者。
+整稿的共同身份由配色关系、文字角色、基线、摄影色调、来光方向、构图与运动节奏共同维系；统一风格不等于统一背景。不同背景应有明确的主次与交接逻辑，允许克制页面与高潮页面相间，不得把多套体系机械拼贴成互不相干的风格。
+【64｜背景家族与实际分类：不能以标签作弊】
+为每个最终可见页登记一个 PRIMARY_BACKGROUND_FAMILY，另登记真实可见的次级层与变体。分类以最终稳定阅读态的可见背景和主要空间关系为依据，并由实际对象、图层、媒体、源合同交叉验证。存在一张图片不等于摄影背景；素材嵌入不等于材质在视觉上发挥作用。
+F01 / S12_MATERIAL_FABRIC：正式静态织物、全幅染光织物、织物加独立粒子、经批准的真实布面运动。各色、静态与粒子变体均归属于同一背景家族，不能拆成多个家族规避连续重复门禁。
+F02 / PHOTOGRAPHIC_ENVIRONMENT：真实且内容相关的全幅或近全幅摄影、大面积场景、场景主导的半幅摄影。普通旁置小图或表格内证据图若仍由平面底板主导，按平面底板归类。全幅、半幅、同一照片裁切属于同一摄影家族。
+F03 / S13_ATMOSPHERIC_LIGHTING：具有宽幅方向照明、黑暗负空间、连续低频明暗、介质散射与衰减的静态光场或动态光场。静态与动态、红金蓝等色型均为同一家族，但分别登记其运动资格与参数。
+F04 / S15_SPATIAL_SCENE：具有真实前中远景、主视觉锚、遮挡、光照、透视或多层空间组织的场景背景。可以由真实摄影、原生对象或合法渲染组件构建。仅把一张图片放大、给矩形投影或把书封放在纯色上，不能归入空间场景。
+F05 / OTHER_VERIFIED_BACKGROUND：中央库当前存在的其他独立且合格的背景机制，例如有独立深度与材质逻辑的 Shader、三维环境、Tendril 或其他作品的空间背景。与 F01—F04 实质相同的机制必须归入相应家族。原生 3D、2.5D、预渲染按真实能力分别登记。
+F06 / FLAT_MINIMAL：纯色或普通平面色板、几何色块、普通渐变、被大面积不透明内容板压到不可辨识的材质/光场；包括只添加少量插图或装饰的平面方案。它只允许作为有充分阅读理由的孤立例外，不计入专业背景家族最低数量。
+F07 / USER_LOCKED_TEMPLATE：用户明确锁定的母版或背景，只对受保护页面成立；未锁定的页面仍按 F01—F06 判定。自定义家族须解释其机制与现有家族的实质区别，不能由改名、颜色、明暗、粒子开关或不同资产文件名产生。
+【65｜整稿硬门禁：相邻重复、纯色比例及真实采用】
+本版执行  /  逐页绑定最终媒体关系、渲染图和采用理由。对照关闭背景的同版渲染，出现遮蔽时重新分类再统计。
+对自由设计任务以正式可见的 N 页为分母（排除未放映的隐藏测试页；不得增加空白页、测试页或装饰过渡页稀释比例）。按实际放映顺序生成背景家族序列；按连续出现的实际家族计算 longest_run，不因换章节、色值、材质文件名、运动开关或变更前景卡片而清零。
+BG_REPEAT_MAX：任何同一背景家族连续使用不得超过 2 页；第 3 页必须更换实质不同的背景机制。共享摄影焦点、相同材质或连续叙事最多在两页内实现，第三页可通过视觉锚、来光、局部前景或跨页运动承接；不能以「叙事连续」作为第三张同类底板的通用免责。只有用户明确锁定模板、背景或连续镜头范围时才记录具体例外，不得由执行者自行批准。
+BG_FLAT_ISOLATION：F06 最长连续段 = 1；任意两个相邻的纯色主导页均不合格。全稿允许零张纯色主导页。若确有高密度精确表格、文献对读等理由，默认上限为 max(1, floor(0.10 × N)) 张；24 页最多 2 张。每张须有独立阅读理由，且通过至少一种合格非纯色候选的实际构图对照。此 10% 是本补丁的自由设计默认生产上限，不是通用审美定律；用户可在具体任务中另行规定。前景局部浅色阅读面板不自动计为纯色页，但不得遮蔽背景至仅剩狭窄边框。
+BG_ACTUAL_DIVERSITY：自由设计 N≥8 页时，至少 3 种专业背景家族在最终成品实际可见（不计 F06/F07）；N≥12 页且四类核心机制符合主题并具备正式资格时，优先实际实现 F01—F04 四类。不是只在分镜列出候选。短稿根据内容选择，不强制凑满家族。若某机制不具备合法资产或真实运行资格，尝试其他合格家族；未达到适用硬门禁须记录 PARTIAL/BLOCKED，不能通过重分类获得 PASS。
+BG_DOMINANCE_REVIEW：在 N≥12 且无固定模板的稿件，单一家族占比超过半数即触发独立复审；审查是否存在替代背景机会，修复可证的机械占用。不得为了通过多样性而随机轮换颜色或牺牲信息理解。
+BG_INTERIOR_REUSE：指定并适合本次题材的 Fabric、S13 光场、S15 空间设计等不允许象征性地只在封面、章节页或结尾使用。对正文（排除仅标题封面与纯致谢）分别评估；较长自由设计稿中，指定且可用的 S12、S13 应分别在适合的正文实际出现，S13 至少安排两个有实质不同内容角色的正文或章节引入页面（N≥12、源与环境具备资格且任务允许时），优先同时使用静态与动态路线。若确实不适合或用户明确限定，逐页提供实质理由，不得把技术复杂、时间紧、已用过首页当作跳过依据。
+【66｜S12 Fabric：资产池、多色与粒子真实复用】
+严格继承第 08、37 章的生产权威，先从当前 S12 根 manifest、FABRIC_PRODUCTION_REGISTRY、production contract 及 fabric_selection.py 解析现行正式资产、源 Hash、批准等级、许可与依赖。既有 fabric-routing-20261114.1 只作为历史基线，未来按真实正式更新发现，不冻结版本与绝对路径。
+重点读取 S12 Worlds 2022视觉体系\14_专项材质系统_Fabric布料背景\12_MaterialEngineering_20261024，以及 14_GlobalChromaticFabric_20261101_全幅染光\09_应用示例\assets、其相应 manifest、使用说明、调用示例、参数、代码、验收与外置 FabricMaterialEngineering。全库其他已登记高质量 Fabric 同样纳入候选，不局限于一张示例。静态黑、白、蓝优先按 MaterialEngineering12 的 approved-base 3840×2160 母图规则；复合色、全幅染光、独立粒子及特定氛围遵循 Global14 或更新合同。
+对适用页主动比较 black、black-gold、blue、blue-gold、blue-white、blue-white-gold、gold、gold-red、white、white-azure 及对应粒子预设；文件夹中存在不代表每个同名文件已获生产资格。以注册 ID、SHA256、原始画质和具体许可为准。尤其避免不分批准等级直接使用 assets 中同名黑、白、蓝替代正式母图。未注册的变体经实际目标验收后方可用于该任务，并说明残差。
+BG_FABRIC_VARIANTS：当全稿实际使用 Fabric ≥3 页且允许自由配色，至少选用两种具有实质差异且符合主题的正式色型或照明材质变体；当 ≥5 页时主动比较至少三种色型，合理选择，不得默认一色到底。若当前正文适合不同的色温/情绪，则优先在不同叙事段采用不同变体；无理由全用同色判定 FAILED。用户指定单色材质的具体页除外。
+粒子版本不是强制覆盖所有织物页。对于适合表达转折、成果、空间氛围的页，必须真实评估并择优使用获准粒子预设或独立运动层；不得只调用无粒子的基础资产而完全忽视可用资源。若本次明确要求粒子，实际交付对应页与证据。不能将粒子静图标为运动，不能将静态布面+粒子标为 Cloth Dynamics。
+多色 Fabric 在同一连续材质与光照响应中融合，保留真实褶皱、微织纹、侧光、遮蔽、亮脊和深影；不是拼接不同颜色的布料，不是覆盖色块。禁止塑料次品、早期程序化平面波纹、640×360/30fps 旧 smoke test、Advanced16/temp/native-capture、未知截图与未批准动画。读取相应资产与许可，必要时从正式实现生成任务级变体；不要凭空重新画一个相似布纹。静态、粒子与真实布面形变分别验收。
+【67｜S13 光场：静态与动态是两条正式设计路线】
+必须完整阅读《光场分析》当前正文及 S13 Worlds 2023视觉体系\17_专项动态背景系统_DynamicBackground 的 DynamicBackground.md、parameters.json、Prompt.md、ADJUSTMENT_RECORD.md、VALIDATION.json、根 manifest、相关 03/05/06/12/13/16 专项与 embers.mjs、现行 Shader/Adapter。查看素材\S13\动态背景A.mp4、动态背景B.mp4 及正式重建证据。若《光场分析》附件存在，优先本轮实际版本；桌面文件仅作可核对的来源，不凭文件名猜测。以真实现行入口代替已迁移路径。
+源 DNA 是 Cinematic Dark Atmospheric Lighting：深黑空间、画外宽幅方向光、柔和体积散射、非均匀低频照明、深度衰减、局部介质与独立余烬。红色不是背景填充色，而是照亮黑暗的光。其他颜色同理。原片中虚拟光源和技术推断不得冒称为原作者实际使用的物理算法。
+STATIC_LIGHT_FIELD：从已验证光场实现取得经独立构图与色彩审查的高分辨率稳定关键帧，或调用同一场逻辑在固定参数/时间上渲染静态光场。保留宽幅柔性侧光、亮度非均匀性、黑暗负空间、散射和自然衰减。它可以完全没有粒子、也不需要循环；适合正文、高密度引用、对照等需要安静阅读的页面。普通黑蓝渐变、黑金色板、径向光晕或一张雾纹贴图不构成静态光场。
+DYNAMIC_LIGHT_FIELD：保持上述空间关系，同时实现光照强度、覆盖范围、局部亮度、相位和光场重心的连续缓慢演化；粒子可独立开关，粒子位置、大小、速度、亮度、拖尾及深度层次存在差异。不得把静图、全层透明度同步呼吸或单纯粒子移动标成动态光场。根据讲述需要选动态读态、短开场后稳定、或持续低强度循环，避免背景抢夺前景。
+对于正文，静态光场不是动态光场的低端替代品；它是具有相同视觉 DNA 但不同时间行为的独立路线。用户明确要求某页动态时，静态不能替代。动态受真实宿主限制时先调用其他经过验证的 Hybrid 或原生适配，必要时如实保留限制。
+【68｜光场跨色与参数控制：不局限黑红】
+采用第 40—43 章及《光场分析》的光照驱动模型，而非颜色驱动的平面填充。深黑底上的红、暖金、琥珀、蓝、青、紫、银白，或金银、蓝金复合光均可作为主题候选。暖主光和冷补光必须在同一空间/介质中交叠、衰减及自然融合；不是一半暖一半冷。
+每个选定色型必须有真实参数与生成记录：黑位、光源方向、场宽、强度、衰减、介质密度与尺度、低频空间变化、曝光、亮部滚降、局部相位、运动速度、粒子大小/亮度/色彩/分布/深度、循环时长。按选定引擎真实字段映射；保留 seed、输入源摘要、输出哈希与再生成命令。
+已知 V2.1 中红、暖金有本机 60fps 样片路线；其余色型有试色/探针不等于已完成动态生产。优先使用当前正式合格路线；对于新色型，实际输出静态试样或动态测试，比较可见场、暗部、高光、对比、连续帧及实际投影，获得本任务资格。不得只换 RGB 后宣称全部色型通过。
+验收至少比较：黑暗负空间比例；方向；照明覆盖；非均匀低频明暗；衰减；遮挡；静态与动态的真实差异；粒子关闭后的独立光场；多色交叠；正文最差对比。动态额外检查帧间真实演化、首尾接点、时间相位与媒体时序。出现硬边几何光束、巨大圆形光晕、全屏均匀染色、色块拼贴、同步机械闪烁、普通星空、过量 Bloom/霓虹一律返工。
+【69｜真实摄影与 S15 空间背景的主动竞争】
+并行检索本页高度相关的真实摄影/原始资料。已提供素材优先；遵循第 18、38、39 章及 reference-image-research，核验主体、事件、时间、来源、许可、原始像素与最终裁切有效像素。优先高分辨率原图；必要时保守去噪、去块、锐化、色阶和局部对比处理，不能伪造事实或原文。图像不足则找更好原图，不用插值冒充细节。
+真实照片具有强叙事价值时，必须试做直接作为最底层的全幅/近全幅摄影，以及适合主体的大面积跨栏或分层方案。将原生标题、正文、数字放于合适的负空间；按实际情况调节字重、字号、颜色、局部羽化蒙版、色阶、曝光与饱和度。保护人物、事件、学术证据和照片主要轮廓。不要把好照片机械压缩为右边角插图，也不要为了保护正文覆盖整张照片以至仅剩一条边。
+S15 空间场景要从当前正式 Identity、BlackGold、AdvancedMotion、Spatial Hero、Camera、材质与构图源机制中提取层次、锚点、空间遮挡、主/次光、镜头关系和阅读轴。对正文可使用文献、器物、研究场景等合题主体构成空间；不必强制有原生 3D 或电竞色彩。前中远景与真实深度行为须有实现依据，普通平面缩放不得冒称 3D。静态空间背景亦需有可见的纵深与清楚的主次。
+适当页面可以完全不使用 Fabric 或中央光场，直接用高质量真实摄影承载叙事；也可使用其他正式背景家族。高级审美并非将多个来源全部堆在一页。每页应有清楚的主视觉与被选择背景的独立职责。
+【70｜背景与前景、时间线的实际融合】
+背景换型不是批量替换 slide.background.fill。重新检查原生文本框、字号、字重、字色、对比、基线、卡片透明度、蒙版、图片裁切、视觉锚、层级与稳定阅读区。必要时调整版面几何但保护既定内容、备注、页数和讲述人边界。禁止用整页不透明米白面板遮住已选背景；局部阅读板可以保留，且其尺寸应由内容确定。
+对每页记录真正可见的背景范围、原生前景的文字安全区、重要主体、层叠关系及进入/稳定/退出状态。正文笔画的最亮/最暗背景位置及动态最差帧必须通过对比与投影审查。发生冲突先调节局部照明、遮罩、裁切、文字位置和色彩，不把全页重置为默认纯色。
+背景静态可以采用原生图层、获准 4K 母图或适当高分辨率光场帧。动态路线采用当前已验证 Native/Hybrid，正式预渲染遵循 60fps 及目标有效分辨率；原生 PowerPoint 无视频帧率声明。背景媒体的首帧、循环、暂停、退出、快速点击、返回重入、前景时间线和跨页锚点必须复验。任何背景变更不得删掉或降级原有高质量页内动画及转场；涉及几何、媒体或对象 ID 的修改必须修复并实测受影响边界。
+【71｜强制落地：逐页矩阵、真实输出和可运行门禁】
+本版执行  /  按成稿散列锁定检查结果。任何一页替换后重新统计整稿，并复验改动页两侧交接。
+在第 35 章的 SLIDE_BACKGROUND_SELECTION_MATRIX 中新增或明确：slide_id、content_role、primary_family、visible_family、variant、asset_id、source_path/hash、approved_status、secondary_layers、visible_extent、candidate_comparison、readability_reason、light_parameters、static_or_dynamic、actual_object_id/media_id、before/after_visual、adjacent_edge、qa_status。所有 N 页必须有实际记录，计划与最终实见分别填报。对普通纯色候选及较高价值摄影机会保留简洁的同页对照。
+建立 BACKGROUND_DISTRIBUTION_QA（JSON 或 CSV）和最终联系表。运行现有 cinematic_review.py 及工作台验证入口，检查它们是否真实覆盖本补丁的数值门禁。若没有对应功能，必须在当前任务目录创建轻量检查脚本/适配器，读取最终 PPTX 放映顺序、对象及媒体，关联经人工或视觉审查确认的 visible_family，计算家族数量、比例、最长连续段、纯色页上限与孤立性、Fabric 变体、S13 正文使用，并输出失败页码/连续区间。不能只验证计划中的 family 字段；需与最终实际渲染逐页匹配。算法只能辅助识别，图层可见性和空间质量由独立视觉审查确认。
+逻辑：N = 正式可见页数；flat_count = F06 页数；flat_cap = max(1, floor(0.10 × N))；flat_run ≤ 1；每个真实家族最长连续段 ≤ 2；N≥8 时 distinct_professional_families ≥ 3。明确用户模板例外逐页列出，不得混入自由页以稀释比例；自由页按其自身数量复核纯色上限，连续性按实际播放顺序检查。补丁的其他适用门禁见第 65—70 章。以实际数据而非自评文字执行，所有失败给出 page/edge/reason。
+至少用反例测试：三张相邻同类但不同颜色 Fabric；两张相邻浅色板；24 页中 3 张不相邻纯色；只有三种候选但实际只用一种；光场只放首页而正文满足适用条件；以小插图将纯色改名摄影；静态底图加粒子冒称真实布面形变。均须按对应门禁失败。再用满足规则的分布测试正例。模板例外必须有实际用户指令，不能自动生成。
+【72｜背景专项回归与独立交付否决】
+第 28、58 章所有原回归项保留。以下新增背景专项回归作为独立硬门禁，不与其他视觉项目平均计分。
+REGRESSION-44 / BG_FLAT_CLUSTER：两张及以上连续纯色主导页，或超过纯色上限。重选背景并同步修改前景，重新核对联系表与全稿分布。
+REGRESSION-45 / BG_FAMILY_RUN：同一家族连续三页及以上，含不同颜色或粒子变体。替换第三页实质机制，重新设计受影响的相邻转场。
+REGRESSION-46 / BG_CANDIDATE_ONLY：只评估多种候选而没有在最终稿实际使用，或资产被不透明面板遮挡而名存实亡。对照 PPTX 与实见画面，补真实页面、修正分类与计算。
+REGRESSION-47 / BG_FABRIC_TOKENISM：仅象征性调用单张 Fabric、无理由一色到底或忽视符合内容的正式复合色和粒子路线。按第 66 章选源、重排、检查哈希和视觉质量。
+REGRESSION-48 / BG_LIGHTFIELD_OPENING_ONLY：长稿明确指定且可用的 S13 光场仅出现在开场，正文没有达到适用要求。根据实际内容引入静态及动态正文场景，核查真实参数和播放，不机械复制封面。
+REGRESSION-49 / BG_STATIC_DYNAMIC_CONFUSION：静态光场、动态光场、独立粒子、布面几何运动之间混淆。按实际机制分类，核验时序、帧差和源资格。
+REGRESSION-50 / BG_PHOTO_OPPORTUNITY_MISSED：高度相关、授权且清晰的摄影仍只被压在角落，无全幅或大面积构图评估。进行同页方案对照，核验原图、构图与文字最差对比。
+REGRESSION-51 / BG_SPATIAL_OR_COLOR_FAKERY：普通矩形、平面渐变、色块拼贴或单图缩放冒称专业光场/空间背景。重建真实空间、材质、照明或采用合格适配；重新核对可见结果与源证据。
+REGRESSION-52 / BG_VISUAL_MASKING：背景实际已嵌入但被大面板遮住、颜色过度调暗导致材质不可辨、图片主体被遮蔽，或为背景换型破坏正文与动画。修改构图和层级、逐页复查阅读并重放相关边界。
+REGRESSION-53 / BG_FALSE_PASS：仅靠分镜、资产名单、XML、单页样图或旧候选结果报告通过。读取当前最终 PPTX、最终渲染和完整背景序列，真实复验并绑定目标 SHA256。
+【73｜最终背景签字与执行入口】
+本补丁不是让执行者重新研发所有背景能力，而是使已有专业能力真正出现在正式作品中。每次执行具体 PPT 任务时，先恢复既有内容和当前工作台，读取 V2.2 完整正文，发现真实专业背景候选并制作全稿分镜；随后进入实际制作，不把记录当作成品。
+交付之前，独立检查正常阅读态、完整联系表、所有页的真实背景分类、连续段、纯色页计数、静态与动态光场、摄影构图、S12 资产来源、S15 空间、正文可读性以及受影响的页内和跨页实播。签发 BG_SOURCE_AUTHORITY、BG_ACTUAL_DIVERSITY、BG_REPEAT_MAX、BG_FLAT_ISOLATION_AND_CAP、BG_FABRIC_VARIANTS、BG_INTERIOR_REUSE、BG_LIGHTFIELD_FIDELITY、BG_PHOTO_COMPOSITION、BG_SPATIAL_QUALITY、BG_FOREGROUND_READABILITY、BG_PLAYBACK_HANDOFF。分别提供实际页码、失败区间、最终文件哈希与修复证据；按第 24 章给出状态，适用硬门禁未通过时不得声称正式完整交付。
+若发现纯色扎堆、单一 Fabric、光场只用开场、素材未真正呈现、假多样性或低质场景，必须先修复实际页面；不允许仅调整报告措辞、降低门禁、增加页数或改标签。保留内容和其他所有既有质量门禁。中央库默认只读，当前修复工程独立存放，未来版本与注册表自动发现。
+日常直接使用本文件（V2.1 全文 + 本 V2.2 背景专项增补），不另附旧版副本。BACKGROUND QUALITY IS A RELEASE GATE, NOT A SUGGESTION.
+〔历史版界〕END OF STRICT EXECUTION & CINEMATIC VISUAL-MOTION QUALITY TAIL V2.2
+目标签收
+登记主任务、已核验发行与实际下载、阅读范围、使用条款、输入与输出哈希、专业宿主、失败与修正证据、未测范围及下一安全动作。未经真实目标验证，保留候选状态。

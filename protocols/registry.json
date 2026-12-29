@@ -1,0 +1,42 @@
+{
+  "version": "v1.0.0",
+  "license": "MIT",
+  "author": "Khazix0616",
+  "books": {
+    "E": {
+      "paragraphs": 382,
+      "files": {
+        "E_Mandatory_Execution_GitHub_Native_v1.0.0.docx": "f1f555be63a964a3dde45b265ba9fc1369c88771167a54a7b8d4a2f577442078",
+        "E_Mandatory_Execution_GitHub_Native_v1.0.0.txt": "2b491760cea26bfeb435e300b08c6716439df8d5fd2f214edd7d6473e60b613c"
+      }
+    },
+    "L": {
+      "paragraphs": 217,
+      "files": {
+        "L_Cinematic_Atmospheric_Lighting_GitHub_Native_v1.0.0.docx": "19e9e210ff1b5d3b10454ef49f43286d0f3c7bba3030799337716cbb809e314f",
+        "L_Cinematic_Atmospheric_Lighting_GitHub_Native_v1.0.0.txt": "ac1c1d0ea2da2d0526368cae1f4aeeabe31bd20afef94c22957248ad6fc6733c"
+      }
+    },
+    "M": {
+      "paragraphs": 934,
+      "files": {
+        "M_ANIMATION_ULTRA_V5.2_GitHub_Native_v1.0.0.docx": "ac55e555ce89971860f2812b31aaff1d029be556c220d4fc8da717ce8ac4340c",
+        "M_ANIMATION_ULTRA_V5.2_GitHub_Native_v1.0.0.txt": "c36c779f8264bc9852915cfb044398a8b11b21fd77fad87d29803cb32087ac03"
+      }
+    },
+    "P": {
+      "paragraphs": 1324,
+      "files": {
+        "P_PPT_V2.3_GitHub_Native_v1.0.0.docx": "b52c791db4a5bdc09166d6b73e077f4838cbfa594682c440932894cce30a185a",
+        "P_PPT_V2.3_GitHub_Native_v1.0.0.txt": "d967c2ae9e8cd81bb9a8a88f8cc139d3fb36db7653b7ce640b5c2c479daa32b9"
+      }
+    },
+    "U": {
+      "paragraphs": 920,
+      "files": {
+        "U_ULTRA_V5.2_GitHub_Native_v1.0.0.docx": "8a40c3bfb8ba0daa5e6034123fe8b900a109d5bdc2eb8372c71fe4bd00a37f7e",
+        "U_ULTRA_V5.2_GitHub_Native_v1.0.0.txt": "fc8a8da03342045ef5a5581761b783f13d86830331affc07f34d8cb246314cf9"
+      }
+    }
+  }
+}
